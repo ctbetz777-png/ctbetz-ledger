@@ -4,7 +4,11 @@
  "date": "2026-12-05",
  "status": "SHADOW",
  "plays": [
+ {"id": "college-2026-12-05-751dd91a", "matchup": "Arizona @ St. John's", "pick": "Under 166.5", "line": 166.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2026-12-05T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "college-2026-12-05-6981eec5", "matchup": "Louisville @ Michigan", "pick": "Michigan +3.5", "line": 3.5, "market": "Spread", "event": null, "tier": "LEAN", "price": -104, "book": "DraftKings", "start": "2026-12-05T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "college-2026-12-05-8504d5ab", "matchup": "Nebraska @ Creighton", "pick": "Under 156.5", "line": 156.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -107, "book": "DraftKings", "start": "2026-12-05T13:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "college-2026-12-05-b9a4b597", "matchup": "Indiana @ UCLA", "pick": "UCLA +13.5", "line": 13.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-05T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
- {"id": "college-2026-12-05-ef429e70", "matchup": "North Texas @ UTSA", "pick": "North Texas +7.5", "line": 7.5, "market": "Spread", "event": null, "tier": "LEAN", "price": -110, "book": "DraftKings", "start": "2026-12-05T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ {"id": "college-2026-12-05-ef429e70", "matchup": "North Texas @ UTSA", "pick": "North Texas +7.5", "line": 7.5, "market": "Spread", "event": null, "tier": "LEAN", "price": -110, "book": "DraftKings", "start": "2026-12-05T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "college-2026-12-05-732c8fda", "matchup": "Gonzaga @ UCLA", "pick": "Gonzaga +1.5", "line": 1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -120, "book": "DraftKings", "start": "2026-12-05T23:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
  ]
 }

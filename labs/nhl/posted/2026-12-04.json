@@ -1,0 +1,13 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NHL",
+ "date": "2026-12-04",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nhl-2026-12-04-70ffa6d3", "matchup": "SJS @ NYI", "pick": "Calum Ritchie (NYI) Over 1.5 Shots on goal", "line": 1.5, "market": "SOG", "event": null, "tier": "LEAN", "price": 140, "book": "BetMGM", "start": "2026-12-04T19:00:00-05:00", "locked_at": "2026-12-04T15:45:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-04-f5092646", "matchup": "SJS @ NYI", "pick": "Simon Holmstrom (NYI) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 104, "book": "FanDuel", "start": "2026-12-04T19:00:00-05:00", "locked_at": "2026-12-04T15:45:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-04-b68402a7", "matchup": "CHI @ STL", "pick": "Anton Frondell (CHI) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 115, "book": "BetMGM", "start": "2026-12-04T20:00:00-05:00", "locked_at": "2026-12-04T15:45:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nhl-2026-12-04-6db104ce", "matchup": "CHI @ STL", "pick": "Dylan Holloway (STL) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 140, "book": "BetMGM", "start": "2026-12-04T20:00:00-05:00", "locked_at": "2026-12-04T15:45:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nhl-2026-12-04-8ffa72f4", "matchup": "CHI @ STL", "pick": "Robert Thomas (STL) Over 1.5 Points", "line": 1.5, "market": "Points", "event": null, "tier": "PLAY", "price": 164, "book": "FanDuel", "start": "2026-12-04T20:00:00-05:00", "locked_at": "2026-12-04T15:45:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

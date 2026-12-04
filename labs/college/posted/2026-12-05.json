@@ -1,0 +1,10 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "College",
+ "date": "2026-12-05",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "college-2026-12-05-b9a4b597", "matchup": "Indiana @ UCLA", "pick": "UCLA +13.5", "line": 13.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-05T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "college-2026-12-05-ef429e70", "matchup": "North Texas @ UTSA", "pick": "North Texas +7.5", "line": 7.5, "market": "Spread", "event": null, "tier": "LEAN", "price": -110, "book": "DraftKings", "start": "2026-12-05T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "College",
+ "date": "2026-12-04",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "college-2026-12-04-0e98786a", "matchup": "Louisiana Tech @ Georgia Southern", "pick": "Georgia Southern −3.5", "line": -3.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -105, "book": "DraftKings", "start": "2026-12-04T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "college-2026-12-04-f4cfb6cd", "matchup": "Manhattan @ Fairfield", "pick": "Over 141.5", "line": 141.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -113, "book": "DraftKings", "start": "2026-12-04T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "college-2026-12-04-d199cac5", "matchup": "Merrimack @ Siena", "pick": "Under 150.5", "line": 150.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -105, "book": "DraftKings", "start": "2026-12-04T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "college-2026-12-04-b639d584", "matchup": "Quinnipiac @ Iona", "pick": "Over 133.5", "line": 133.5, "market": "Total", "event": null, "tier": "LEAN", "price": -109, "book": "DraftKings", "start": "2026-12-04T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "college-2026-12-04-05c19c5a", "matchup": "Sacred Heart @ Marist", "pick": "Marist −3.5", "line": -3.5, "market": "Spread", "event": null, "tier": "LEAN", "price": -106, "book": "DraftKings", "start": "2026-12-04T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "college-2026-12-04-47a4ce42", "matchup": "Sacred Heart @ Marist", "pick": "Over 143.5", "line": 143.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-04T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "college-2026-12-04-7570f657", "matchup": "UConn @ Illinois", "pick": "Illinois −4.5", "line": -4.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -116, "book": "DraftKings", "start": "2026-12-04T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "college-2026-12-04-68253607", "matchup": "Sam Houston @ Rice", "pick": "Over 157.5", "line": 157.5, "market": "Total", "event": null, "tier": "LEAN", "price": -109, "book": "DraftKings", "start": "2026-12-04T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "college-2026-12-04-c89d7e06", "matchup": "Sam Houston @ Rice", "pick": "Sam Houston −1.5", "line": -1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-04T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "Tennis",
+ "date": "2026-12-04",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "tennis-2026-12-04-88c9113b", "matchup": "Aliona Falei v Elena Pridankina", "pick": "Aliona Falei to win", "line": null, "market": "Moneyline", "event": "Open Angers Loire Trélazé · Quarterfinal", "tier": "TRACKING", "price": -144, "book": "FanDuel", "start": "2026-12-04T10:00:00-05:00", "locked_at": "2026-12-04T05:50:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "tennis-2026-12-04-51b42ae8", "matchup": "Laura Pigossi v Marie Vogt", "pick": "Marie Vogt to win", "line": null, "market": "Moneyline", "event": "Quito Open · Quarterfinal", "tier": "TRACKING", "price": 220, "book": "FanDuel", "start": "2026-12-04T10:00:00-05:00", "locked_at": "2026-12-04T05:50:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "tennis-2026-12-04-44745f54", "matchup": "Valeriya Strakhova v Anastasia Zolotareva", "pick": "Anastasia Zolotareva to win", "line": null, "market": "Moneyline", "event": "Quito Open · Quarterfinal", "tier": "TRACKING", "price": -102, "book": "FanDuel", "start": "2026-12-04T10:00:00-05:00", "locked_at": "2026-12-04T05:50:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

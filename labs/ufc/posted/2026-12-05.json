@@ -1,0 +1,15 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "UFC",
+ "date": "2026-12-05",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ufc-2026-12-05-1f2661ac", "matchup": "Abdul Hussein v Hecher Sosa", "pick": "Hecher Sosa to win", "line": null, "market": "Moneyline", "event": "Bantamweight", "tier": "TRACKING", "price": 160, "book": "DraftKings", "start": "2026-12-05T10:00:00-05:00", "locked_at": "2026-12-04T08:00:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "ufc-2026-12-05-da0e9af3", "matchup": "Bruno Silva v Jafel Filho", "pick": "Bruno Silva to win", "line": null, "market": "Moneyline", "event": "Flyweight", "tier": "TRACKING", "price": 114, "book": "DraftKings", "start": "2026-12-05T10:00:00-05:00", "locked_at": "2026-12-04T08:00:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "ufc-2026-12-05-ad3aab3d", "matchup": "Marco Tulio v JunYong Park", "pick": "Marco Tulio to win", "line": null, "market": "Moneyline", "event": "Middleweight", "tier": "TRACKING", "price": -176, "book": "FanDuel", "start": "2026-12-05T10:00:00-05:00", "locked_at": "2026-12-04T08:00:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "ufc-2026-12-05-d762b259", "matchup": "Mateusz Rębecki v Elves Brener", "pick": "Elves Brener to win", "line": null, "market": "Moneyline", "event": "Lightweight", "tier": "TRACKING", "price": 114, "book": "DraftKings", "start": "2026-12-05T10:00:00-05:00", "locked_at": "2026-12-04T08:00:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "ufc-2026-12-05-113b188c", "matchup": "Modestino Rodrigues v Matthieu Letho Duclos", "pick": "Modestino Rodrigues to win", "line": null, "market": "Moneyline", "event": "Middleweight", "tier": "TRACKING", "price": 106, "book": "FanDuel", "start": "2026-12-05T10:00:00-05:00", "locked_at": "2026-12-04T08:00:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "ufc-2026-12-05-8862678e", "matchup": "Pavel Andrusca v Mehemmedeli Osmanli", "pick": "Mehemmedeli Osmanli to win", "line": null, "market": "Moneyline", "event": "Bantamweight", "tier": "TRACKING", "price": 112, "book": "FanDuel", "start": "2026-12-05T10:00:00-05:00", "locked_at": "2026-12-04T08:00:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "ufc-2026-12-05-b3ceb1fa", "matchup": "Uran Satybaldiev v Ivan Gnizditskiy", "pick": "Ivan Gnizditskiy to win", "line": null, "market": "Moneyline", "event": "Light Heavyweight", "tier": "TRACKING", "price": 130, "book": "DraftKings", "start": "2026-12-05T10:00:00-05:00", "locked_at": "2026-12-04T08:00:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

@@ -4,6 +4,6 @@
  "date": "2026-12-03",
  "status": "SHADOW",
  "plays": [
- {"id": "tennis-2026-12-03-077a3f29", "matchup": "Marie Vogt v Miriana Tona", "pick": "Miriana Tona to win", "line": null, "market": "Moneyline", "event": "Quito Open · Round 2", "tier": "TRACKING", "price": 112, "book": "BetRivers", "start": "2026-12-03T10:05:00-05:00", "locked_at": "2026-12-03T05:48:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "tennis-2026-12-03-077a3f29", "matchup": "Marie Vogt v Miriana Tona", "pick": "Miriana Tona to win", "line": null, "market": "Moneyline", "event": "Quito Open · Round 2", "tier": "TRACKING", "price": 112, "book": "BetRivers", "start": "2026-12-03T10:05:00-05:00", "locked_at": "2026-12-03T05:48:00-05:00", "in_record": true, "result": "L", "units": -1.0}
  ]
 }

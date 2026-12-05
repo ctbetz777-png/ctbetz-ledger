@@ -1,0 +1,13 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NHL",
+ "date": "2026-12-05",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nhl-2026-12-05-677f9233", "matchup": "NJD @ PIT", "pick": "Jack Hughes (NJD) Over 1.5 Points", "line": 1.5, "market": "Points", "event": null, "tier": "PLAY", "price": 175, "book": "ESPN BET", "start": "2026-12-05T15:00:00-05:00", "locked_at": "2026-12-05T12:40:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nhl-2026-12-05-78a31d3f", "matchup": "NJD @ PIT", "pick": "Nico Hischier (NJD) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 130, "book": "Bally Bet", "start": "2026-12-05T15:00:00-05:00", "locked_at": "2026-12-05T12:40:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-05-961d477d", "matchup": "WSH @ CGY", "pick": "Ilya Protas (WSH) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 110, "book": "BetMGM", "start": "2026-12-05T15:30:00-05:00", "locked_at": "2026-12-05T12:40:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nhl-2026-12-05-80211940", "matchup": "WSH @ CGY", "pick": "Martin Fehervary (WSH) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 225, "book": "Bally Bet", "start": "2026-12-05T15:30:00-05:00", "locked_at": "2026-12-05T12:40:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-05-2dfdc57b", "matchup": "WSH @ CGY", "pick": "Matt Coronato (CGY) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": -115, "book": "BetMGM", "start": "2026-12-05T15:30:00-05:00", "locked_at": "2026-12-05T12:40:00-05:00", "in_record": false, "result": null, "units": null}
+ ]
+}

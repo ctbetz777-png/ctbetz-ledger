@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "College",
+ "date": "2026-12-06",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "college-2026-12-06-e8d24f0d", "matchup": "Maryland @ Ohio State", "pick": "Ohio State −7.5", "line": -7.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-06T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

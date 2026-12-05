@@ -5,6 +5,7 @@
  "status": "SHADOW",
  "plays": [
  {"id": "nba-2026-12-04-d1f26081", "matchup": "PHI @ ATL", "pick": "Kentavious Caldwell-Pope Over 4.5 points", "line": 4.5, "market": "Points", "event": null, "tier": "LEAN", "price": -121, "book": "DraftKings", "start": "2026-12-04T19:00:00-05:00", "locked_at": "2026-12-04T15:01:00-05:00", "in_record": true, "result": null, "units": null},
- {"id": "nba-2026-12-04-b44ad32e", "matchup": "SAS @ DAL", "pick": "Daniel Gafford Over 9.5 points", "line": 9.5, "market": "Points", "event": null, "tier": "LEAN", "price": 195, "book": "DraftKings", "start": "2026-12-04T21:30:00-05:00", "locked_at": "2026-12-04T17:36:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "nba-2026-12-04-b44ad32e", "matchup": "SAS @ DAL", "pick": "Daniel Gafford Over 9.5 points", "line": 9.5, "market": "Points", "event": null, "tier": "LEAN", "price": 195, "book": "DraftKings", "start": "2026-12-04T21:30:00-05:00", "locked_at": "2026-12-04T17:36:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nba-2026-12-04-ea535b86", "matchup": "SAS @ DAL", "pick": "Julian Champagnie Over 9.5 points", "line": 9.5, "market": "Points", "event": null, "tier": "PLAY", "price": 104, "book": "DraftKings", "start": "2026-12-04T21:30:00-05:00", "locked_at": "2026-12-04T20:31:00-05:00", "in_record": true, "result": null, "units": null}
  ]
 }

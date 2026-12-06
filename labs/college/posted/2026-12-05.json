@@ -115,6 +115,6 @@
  {"id": "college-2026-12-05-1ca1ae47", "matchup": "Seattle U @ San José State", "pick": "Over 144.5", "line": 144.5, "market": "Total", "event": null, "tier": "LEAN", "price": -107, "book": "DraftKings", "start": "2026-12-05T21:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0},
  {"id": "college-2026-12-05-8e388552", "matchup": "Colorado State @ Colorado", "pick": "Colorado −3.5", "line": -3.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-05T22:00:00-05:00", "locked_at": null, "in_record": true, "result": "W", "units": 0.89},
  {"id": "college-2026-12-05-f7896042", "matchup": "UC San Diego @ UC Irvine", "pick": "UC Irvine −7.5", "line": -7.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-05T22:00:00-05:00", "locked_at": null, "in_record": true, "result": "W", "units": 0.91},
- {"id": "college-2026-12-05-732c8fda", "matchup": "Gonzaga @ UCLA", "pick": "Gonzaga +1.5", "line": 1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -120, "book": "DraftKings", "start": "2026-12-05T23:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ {"id": "college-2026-12-05-732c8fda", "matchup": "Gonzaga @ UCLA", "pick": "Gonzaga +1.5", "line": 1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -120, "book": "DraftKings", "start": "2026-12-05T23:30:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0}
  ]
 }

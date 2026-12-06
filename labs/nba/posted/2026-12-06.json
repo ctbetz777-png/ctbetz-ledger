@@ -5,6 +5,8 @@
  "status": "SHADOW",
  "plays": [
  {"id": "nba-2026-12-06-a6058c74", "matchup": "PHX @ HOU", "pick": "Dillon Brooks Under 3.5 rebounds", "line": 3.5, "market": "Rebounds", "event": null, "tier": "LEAN", "price": -117, "book": "DraftKings", "start": "2026-12-06T15:30:00-05:00", "locked_at": "2026-12-06T11:38:00-05:00", "in_record": true, "result": null, "units": null},
- {"id": "nba-2026-12-06-81ef5dc1", "matchup": "MIL @ UTA", "pick": "Jaime Jaquez Jr. Over 3.5 rebounds", "line": 3.5, "market": "Rebounds", "event": null, "tier": "LEAN", "price": -146, "book": "DraftKings", "start": "2026-12-06T17:00:00-05:00", "locked_at": "2026-12-06T13:12:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "nba-2026-12-06-81ef5dc1", "matchup": "MIL @ UTA", "pick": "Jaime Jaquez Jr. Over 3.5 rebounds", "line": 3.5, "market": "Rebounds", "event": null, "tier": "LEAN", "price": -146, "book": "DraftKings", "start": "2026-12-06T17:00:00-05:00", "locked_at": "2026-12-06T13:12:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nba-2026-12-06-3732f1ec", "matchup": "ORL @ CLE", "pick": "Anthony Black Over 14.5 points", "line": 14.5, "market": "Points", "event": null, "tier": "LEAN", "price": 208, "book": "DraftKings", "start": "2026-12-06T18:00:00-05:00", "locked_at": "2026-12-06T14:14:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nba-2026-12-06-00968d3f", "matchup": "WAS @ NYK", "pick": "Alex Sarr Over 8.5 points", "line": 8.5, "market": "Points", "event": null, "tier": "TRACKING", "price": -116, "book": "DraftKings", "start": "2026-12-06T18:00:00-05:00", "locked_at": "2026-12-06T14:14:00-05:00", "in_record": false, "result": null, "units": null}
  ]
 }

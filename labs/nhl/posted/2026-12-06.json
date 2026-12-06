@@ -5,6 +5,7 @@
  "status": "SHADOW",
  "plays": [
  {"id": "nhl-2026-12-06-f09741ab", "matchup": "SJS @ PIT", "pick": "Ivar Stenberg (SJS) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": -110, "book": "BetMGM", "start": "2026-12-06T15:00:00-05:00", "locked_at": "2026-12-06T11:47:00-05:00", "in_record": true, "result": null, "units": null},
- {"id": "nhl-2026-12-06-8be711f5", "matchup": "SJS @ PIT", "pick": "Kris Letang (PIT) Over 1.5 Shots on goal", "line": 1.5, "market": "SOG", "event": null, "tier": "LEAN", "price": -110, "book": "BetMGM", "start": "2026-12-06T15:00:00-05:00", "locked_at": "2026-12-06T11:47:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "nhl-2026-12-06-8be711f5", "matchup": "SJS @ PIT", "pick": "Kris Letang (PIT) Over 1.5 Shots on goal", "line": 1.5, "market": "SOG", "event": null, "tier": "LEAN", "price": -110, "book": "BetMGM", "start": "2026-12-06T15:00:00-05:00", "locked_at": "2026-12-06T11:47:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-06-a5f78698", "matchup": "NSH @ STL", "pick": "Roman Josi (NSH) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": -120, "book": "BetMGM", "start": "2026-12-06T17:00:00-05:00", "locked_at": "2026-12-06T13:46:00-05:00", "in_record": true, "result": null, "units": null}
  ]
 }

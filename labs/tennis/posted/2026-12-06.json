@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "Tennis",
+ "date": "2026-12-06",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "tennis-2026-12-06-dde5e86a", "matchup": "Clara Burel v Aliona Falei", "pick": "Aliona Falei to win", "line": null, "market": "Moneyline", "event": "Open Angers Loire Trélazé · Final", "tier": "TRACKING", "price": 112, "book": "BetRivers", "start": "2026-12-06T09:00:00-05:00", "locked_at": "2026-12-06T05:41:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "College",
+ "date": "2026-12-07",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "college-2026-12-07-43453c04", "matchup": "Indiana @ Iowa", "pick": "Iowa −2.5", "line": -2.5, "market": "Spread", "event": null, "tier": "LEAN", "price": -107, "book": "DraftKings", "start": "2026-12-07T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "college-2026-12-07-1d84eda2", "matchup": "Indiana @ Iowa", "pick": "Over 139.5", "line": 139.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -116, "book": "DraftKings", "start": "2026-12-07T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

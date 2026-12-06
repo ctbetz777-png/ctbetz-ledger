@@ -4,7 +4,7 @@
  "date": "2026-12-05",
  "status": "SHADOW",
  "plays": [
- {"id": "nba-2026-12-05-bd6693cf", "matchup": "BOS @ DET", "pick": "Jayson Tatum Over 9.5 rebounds", "line": 9.5, "market": "Rebounds", "event": null, "tier": "LEAN", "price": 238, "book": "DraftKings", "start": "2026-12-05T19:30:00-05:00", "locked_at": "2026-12-05T17:08:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nba-2026-12-05-bd6693cf", "matchup": "BOS @ DET", "pick": "Jayson Tatum Over 9.5 rebounds", "line": 9.5, "market": "Rebounds", "event": null, "tier": "LEAN", "price": 238, "book": "DraftKings", "start": "2026-12-05T19:30:00-05:00", "locked_at": "2026-12-05T17:08:00-05:00", "in_record": true, "result": "L", "units": -1.0},
  {"id": "nba-2026-12-05-be5915cf", "matchup": "BOS @ DET", "pick": "Kevin Huerter Over 3.5 rebounds", "line": 3.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": 166, "book": "DraftKings", "start": "2026-12-05T19:30:00-05:00", "locked_at": "2026-12-05T15:34:00-05:00", "in_record": false, "result": null, "units": null}
  ]
 }

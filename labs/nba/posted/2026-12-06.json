@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NBA",
+ "date": "2026-12-06",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nba-2026-12-06-a6058c74", "matchup": "PHX @ HOU", "pick": "Dillon Brooks Under 3.5 rebounds", "line": 3.5, "market": "Rebounds", "event": null, "tier": "LEAN", "price": -117, "book": "DraftKings", "start": "2026-12-06T15:30:00-05:00", "locked_at": "2026-12-06T11:38:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

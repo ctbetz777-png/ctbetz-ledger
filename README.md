@@ -75,3 +75,7 @@ It does not prove:
 
 21+ only. Nothing here is betting advice, and no result here is a promise of any future result. Gambling problem?
 Call 1-800-GAMBLER or 1-800-MY-RESET.
+
+## Retired labs
+
+- `labs/college/` (College) is frozen after 2026-12-19. College split into NCAAF, NCAAM and NCAAW, each its own lab with its own files from the split on (`labs/ncaaf/`, `labs/ncaam/`, `labs/ncaaw/`). Nothing under `labs/college/` is written again, edited or deleted. Each new lab's `performance.json` carries its league's full graded record, plays from before the split included; the timing proof for those plays is in `labs/college/posted/`.

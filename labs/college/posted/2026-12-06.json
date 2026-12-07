@@ -56,6 +56,6 @@
  {"id": "college-2026-12-06-dca7634c", "matchup": "Sam Houston @ Mississippi State", "pick": "Sam Houston +30.5", "line": 30.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2026-12-06T18:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0},
  {"id": "college-2026-12-06-2c30071d", "matchup": "UCLA @ Oregon", "pick": "Oregon +11.5", "line": 11.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-06T18:00:00-05:00", "locked_at": null, "in_record": true, "result": "W", "units": 0.91},
  {"id": "college-2026-12-06-5c44e9dd", "matchup": "UCLA @ Oregon", "pick": "Under 133.5", "line": 133.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-06T18:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0},
- {"id": "college-2026-12-06-76b7fa22", "matchup": "Tulsa @ Missouri State", "pick": "Over 141.5", "line": 141.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -114, "book": "DraftKings", "start": "2026-12-06T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ {"id": "college-2026-12-06-76b7fa22", "matchup": "Tulsa @ Missouri State", "pick": "Over 141.5", "line": 141.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -114, "book": "DraftKings", "start": "2026-12-06T19:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0}
  ]
 }

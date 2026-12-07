@@ -1,0 +1,10 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NHL",
+ "date": "2026-12-07",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nhl-2026-12-07-6a1ac652", "matchup": "COL @ NYI", "pick": "Simon Holmstrom (NYI) Over 1.5 Shots on goal", "line": 1.5, "market": "SOG", "event": null, "tier": "LEAN", "price": 125, "book": "BetMGM", "start": "2026-12-07T13:00:00-05:00", "locked_at": "2026-12-07T10:21:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-07-18369708", "matchup": "COL @ NYI", "pick": "T.J. Hughes (COL) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 105, "book": "BetMGM", "start": "2026-12-07T13:00:00-05:00", "locked_at": "2026-12-07T10:21:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

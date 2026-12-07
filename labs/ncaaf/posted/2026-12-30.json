@@ -1,0 +1,10 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAF",
+ "date": "2026-12-30",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaaf-2026-12-30-5bbd8528", "matchup": "Louisville @ Auburn", "pick": "Louisville +7", "line": 7.0, "market": "Spread", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2026-12-30T11:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaf-2026-12-30-f646923f", "matchup": "Penn State @ Kentucky", "pick": "Penn State +3", "line": 3.0, "market": "Spread", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2026-12-30T15:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

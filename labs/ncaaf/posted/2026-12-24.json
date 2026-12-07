@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAF",
+ "date": "2026-12-24",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaaf-2026-12-24-b3746ef9", "matchup": "Wyoming @ Tulane", "pick": "Tulane +2.5", "line": 2.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -105, "book": "DraftKings", "start": "2026-12-24T14:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

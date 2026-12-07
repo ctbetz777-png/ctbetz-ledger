@@ -1,0 +1,12 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAF",
+ "date": "2026-12-26",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaaf-2026-12-26-4acf15b0", "matchup": "Virginia @ Northwestern", "pick": "Northwestern −1.5", "line": -1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2026-12-26T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaf-2026-12-26-770b4b6d", "matchup": "James Madison @ Pittsburgh", "pick": "James Madison −2.5", "line": -2.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2026-12-26T14:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaf-2026-12-26-88280f40", "matchup": "Illinois @ North Carolina", "pick": "Illinois +4", "line": 4.0, "market": "Spread", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-26T15:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaf-2026-12-26-74273f77", "matchup": "Marshall @ Central Michigan", "pick": "Central Michigan +2.5", "line": 2.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-26T17:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

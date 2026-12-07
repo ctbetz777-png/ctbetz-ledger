@@ -1,0 +1,10 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAF",
+ "date": "2026-12-23",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaaf-2026-12-23-c1cb03c3", "matchup": "UTSA @ Air Force", "pick": "UTSA +7.5", "line": 7.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -118, "book": "DraftKings", "start": "2026-12-23T17:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaf-2026-12-23-3c83cf0a", "matchup": "Stanford @ Oregon State", "pick": "Oregon State −1.5", "line": -1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-23T19:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

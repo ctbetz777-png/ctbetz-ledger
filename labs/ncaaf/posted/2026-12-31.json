@@ -1,0 +1,10 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAF",
+ "date": "2026-12-31",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaaf-2026-12-31-dd140704", "matchup": "Florida @ Nebraska", "pick": "Nebraska +2.5", "line": 2.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2026-12-31T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaf-2026-12-31-cbcfce17", "matchup": "USC @ Ole Miss", "pick": "Ole Miss +1.5", "line": 1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2026-12-31T15:45:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

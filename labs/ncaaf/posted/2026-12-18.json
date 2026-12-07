@@ -1,0 +1,10 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAF",
+ "date": "2026-12-18",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaaf-2026-12-18-40dd39c3", "matchup": "UConn @ Florida Atlantic", "pick": "Florida Atlantic +3", "line": 3.0, "market": "Spread", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2026-12-18T11:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaf-2026-12-18-8a1bdcf3", "matchup": "Cincinnati @ Alabama", "pick": "Alabama −11.5", "line": -11.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2026-12-18T14:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

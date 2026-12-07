@@ -1,0 +1,11 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAF",
+ "date": "2027-01-02",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaaf-2027-01-02-24f83369", "matchup": "Oklahoma @ Wisconsin", "pick": "Wisconsin +5.5", "line": 5.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2027-01-02T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaf-2027-01-02-4e729507", "matchup": "Memphis @ Louisiana Tech", "pick": "Memphis +2.5", "line": 2.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -105, "book": "DraftKings", "start": "2027-01-02T15:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaf-2027-01-02-48edfa08", "matchup": "Iowa State @ LSU", "pick": "LSU −6.5", "line": -6.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2027-01-02T19:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

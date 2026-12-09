@@ -1,0 +1,12 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAW",
+ "date": "2026-12-09",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaaw-2026-12-09-a8b9156e", "matchup": "UConn @ Notre Dame", "pick": "UConn −4.5", "line": -4.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-09T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-09-b50efbb4", "matchup": "UConn @ Notre Dame", "pick": "Under 147.5", "line": 147.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -105, "book": "DraftKings", "start": "2026-12-09T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-09-41391e4c", "matchup": "Louisville @ Kentucky", "pick": "Louisville +5.5", "line": 5.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-09T21:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-09-944e4a9c", "matchup": "Louisville @ Kentucky", "pick": "Over 136.5", "line": 136.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-09T21:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

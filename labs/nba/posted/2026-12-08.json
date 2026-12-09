@@ -4,6 +4,6 @@
  "date": "2026-12-08",
  "status": "SHADOW",
  "plays": [
- {"id": "nba-2026-12-08-724a37f9", "matchup": "SAS @ MEM", "pick": "Julian Champagnie Over 9.5 points", "line": 9.5, "market": "Points", "event": null, "tier": "LEAN", "price": 134, "book": "DraftKings", "start": "2026-12-08T21:30:00-05:00", "locked_at": "2026-12-08T19:07:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "nba-2026-12-08-724a37f9", "matchup": "SAS @ MEM", "pick": "Julian Champagnie Over 9.5 points", "line": 9.5, "market": "Points", "event": null, "tier": "LEAN", "price": 134, "book": "DraftKings", "start": "2026-12-08T21:30:00-05:00", "locked_at": "2026-12-08T19:07:00-05:00", "in_record": true, "result": "L", "units": -1.0}
  ]
 }

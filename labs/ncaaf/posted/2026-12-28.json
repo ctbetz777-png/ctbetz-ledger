@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAF",
+ "date": "2026-12-28",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaaf-2026-12-28-55c0811c", "matchup": "Army @ Virginia Tech", "pick": "Army +3.5", "line": 3.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -105, "book": "DraftKings", "start": "2026-12-28T14:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

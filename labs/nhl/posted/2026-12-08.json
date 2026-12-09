@@ -4,6 +4,6 @@
  "date": "2026-12-08",
  "status": "SHADOW",
  "plays": [
- {"id": "nhl-2026-12-08-4ae7413b", "matchup": "SEA @ SJS", "pick": "Mackie Samoskevich (SEA) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 116, "book": "FanDuel", "start": "2026-12-08T22:00:00-05:00", "locked_at": "2026-12-08T19:08:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "nhl-2026-12-08-4ae7413b", "matchup": "SEA @ SJS", "pick": "Mackie Samoskevich (SEA) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 116, "book": "FanDuel", "start": "2026-12-08T22:00:00-05:00", "locked_at": "2026-12-08T19:08:00-05:00", "in_record": true, "result": "W", "units": 1.16}
  ]
 }

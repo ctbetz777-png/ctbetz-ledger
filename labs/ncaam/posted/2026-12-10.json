@@ -1,0 +1,17 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAM",
+ "date": "2026-12-10",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaam-2026-12-10-7e54d34a", "matchup": "Lamar @ Portland", "pick": "Lamar +1.5", "line": 1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -114, "book": "DraftKings", "start": "2026-12-10T16:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-10-a14fa9d3", "matchup": "Lamar @ Portland", "pick": "Under 161.5", "line": 161.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -114, "book": "DraftKings", "start": "2026-12-10T16:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-10-31c43d43", "matchup": "Iowa State @ Iowa", "pick": "Iowa +1.5", "line": 1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -118, "book": "DraftKings", "start": "2026-12-10T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-10-061e7a2f", "matchup": "Iowa State @ Iowa", "pick": "Over 133.5", "line": 133.5, "market": "Total", "event": null, "tier": "LEAN", "price": -106, "book": "DraftKings", "start": "2026-12-10T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-10-8d08f6dc", "matchup": "Long Beach State @ Illinois State", "pick": "Over 140.5", "line": 140.5, "market": "Total", "event": null, "tier": "LEAN", "price": -111, "book": "DraftKings", "start": "2026-12-10T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-10-7cbff037", "matchup": "Southern Miss @ McNeese", "pick": "Over 153.5", "line": 153.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -114, "book": "DraftKings", "start": "2026-12-10T19:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-10-1e37e528", "matchup": "Air Force @ Austin Peay", "pick": "Austin Peay −6.5", "line": -6.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-10T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-10-62c98961", "matchup": "Air Force @ Austin Peay", "pick": "Under 163.5", "line": 163.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-10T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-10-517dd97d", "matchup": "Loyola Chicago @ Howard", "pick": "Howard +1.5", "line": 1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -114, "book": "DraftKings", "start": "2026-12-10T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

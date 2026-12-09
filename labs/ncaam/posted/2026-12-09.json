@@ -4,7 +4,7 @@
  "date": "2026-12-09",
  "status": "SHADOW",
  "plays": [
- {"id": "ncaam-2026-12-09-18deff41", "matchup": "UMass Lowell @ Sacred Heart", "pick": "Over 150.5", "line": 150.5, "market": "Total", "event": null, "tier": "LEAN", "price": -105, "book": "DraftKings", "start": "2026-12-09T11:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-09-18deff41", "matchup": "UMass Lowell @ Sacred Heart", "pick": "Over 150.5", "line": 150.5, "market": "Total", "event": null, "tier": "LEAN", "price": -105, "book": "DraftKings", "start": "2026-12-09T11:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0},
  {"id": "ncaam-2026-12-09-e3e2dc84", "matchup": "Sam Houston @ Denver", "pick": "Denver +7.5", "line": 7.5, "market": "Spread", "event": null, "tier": "LEAN", "price": -108, "book": "DraftKings", "start": "2026-12-09T16:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaam-2026-12-09-47c1c2a5", "matchup": "Sam Houston @ Denver", "pick": "Over 148.5", "line": 148.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -111, "book": "DraftKings", "start": "2026-12-09T16:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaam-2026-12-09-98b4afa4", "matchup": "Georgia Southern @ Wofford", "pick": "Georgia Southern +6.5", "line": 6.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -114, "book": "DraftKings", "start": "2026-12-09T18:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},

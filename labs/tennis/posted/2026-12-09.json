@@ -4,6 +4,7 @@
  "date": "2026-12-09",
  "status": "SHADOW",
  "plays": [
- {"id": "tennis-2026-12-09-a5010f16", "matchup": "Rei Sakamoto v Jan Kumstat", "pick": "Jan Kumstat to win", "line": null, "market": "Moneyline", "event": "Next Gen ATP Finals · Group Stage", "tier": "TRACKING", "price": 160, "book": "FanDuel", "start": "2026-12-09T09:30:00-05:00", "locked_at": "2026-12-09T05:16:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "tennis-2026-12-09-a5010f16", "matchup": "Rei Sakamoto v Jan Kumstat", "pick": "Jan Kumstat to win", "line": null, "market": "Moneyline", "event": "Next Gen ATP Finals · Group Stage", "tier": "TRACKING", "price": 160, "book": "FanDuel", "start": "2026-12-09T09:30:00-05:00", "locked_at": "2026-12-09T05:16:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "tennis-2026-12-09-7161fd52", "matchup": "Federico Cina v Darwin Blanch", "pick": "Darwin Blanch to win", "line": null, "market": "Moneyline", "event": "Next Gen ATP Finals · Group Stage", "tier": "TRACKING", "price": -109, "book": "BetRivers", "start": "2026-12-09T13:30:00-05:00", "locked_at": "2026-12-09T09:17:00-05:00", "in_record": true, "result": null, "units": null}
  ]
 }

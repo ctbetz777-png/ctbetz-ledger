@@ -1,0 +1,10 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAM",
+ "date": "2026-12-11",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaam-2026-12-11-5f26a734", "matchup": "Denver @ UTSA", "pick": "Denver +2.5", "line": 2.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-11T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-11-0adfc3ec", "matchup": "Wyoming @ Colorado State", "pick": "Wyoming +1.5", "line": 1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -120, "book": "DraftKings", "start": "2026-12-11T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

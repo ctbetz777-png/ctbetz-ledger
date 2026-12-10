@@ -5,6 +5,10 @@
  "status": "SHADOW",
  "plays": [
  {"id": "ncaam-2026-12-11-5f26a734", "matchup": "Denver @ UTSA", "pick": "Denver +2.5", "line": 2.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-11T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
- {"id": "ncaam-2026-12-11-0adfc3ec", "matchup": "Wyoming @ Colorado State", "pick": "Wyoming +1.5", "line": 1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -120, "book": "DraftKings", "start": "2026-12-11T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ {"id": "ncaam-2026-12-11-a3b7480d", "matchup": "Army @ Columbia", "pick": "Columbia −12.5", "line": -12.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2026-12-11T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-11-ca8b72c7", "matchup": "Army @ Columbia", "pick": "Over 136.5", "line": 136.5, "market": "Total", "event": null, "tier": "LEAN", "price": -110, "book": "DraftKings", "start": "2026-12-11T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-11-967e6272", "matchup": "UNC Greensboro @ NC State", "pick": "Over 152.5", "line": 152.5, "market": "Total", "event": null, "tier": "LEAN", "price": -108, "book": "DraftKings", "start": "2026-12-11T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-11-0adfc3ec", "matchup": "Wyoming @ Colorado State", "pick": "Wyoming +1.5", "line": 1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -120, "book": "DraftKings", "start": "2026-12-11T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-11-eac13a98", "matchup": "Prairie View A&M @ San Diego", "pick": "Over 142.5", "line": 142.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-11T21:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
  ]
 }

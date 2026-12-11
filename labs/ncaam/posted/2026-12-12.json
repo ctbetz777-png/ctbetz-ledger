@@ -4,6 +4,7 @@
  "date": "2026-12-12",
  "status": "SHADOW",
  "plays": [
+ {"id": "ncaam-2026-12-12-f1cc038a", "matchup": "Oklahoma State @ Oklahoma", "pick": "Oklahoma State −7.5", "line": -7.5, "market": "Spread", "event": null, "tier": "LEAN", "price": -106, "book": "DraftKings", "start": "2026-12-12T14:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaam-2026-12-12-fb178a15", "matchup": "Kansas @ UConn", "pick": "UConn +1.5", "line": 1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -123, "book": "DraftKings", "start": "2026-12-12T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaam-2026-12-12-8efa4963", "matchup": "Gonzaga @ Creighton", "pick": "Gonzaga −1.5", "line": -1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2026-12-12T22:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
  ]

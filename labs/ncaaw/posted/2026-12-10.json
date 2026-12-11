@@ -4,7 +4,7 @@
  "date": "2026-12-10",
  "status": "SHADOW",
  "plays": [
- {"id": "ncaaw-2026-12-10-4dd98476", "matchup": "Butler @ DePaul", "pick": "Butler −7.5", "line": -7.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-10T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-10-4dd98476", "matchup": "Butler @ DePaul", "pick": "Butler −7.5", "line": -7.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-10T19:00:00-05:00", "locked_at": null, "in_record": true, "result": "W", "units": 0.91},
  {"id": "ncaaw-2026-12-10-283b421f", "matchup": "Georgetown @ St. John's", "pick": "St. John's −9.5", "line": -9.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-10T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaaw-2026-12-10-27547110", "matchup": "Arkansas State @ Texas", "pick": "Arkansas State +49.5", "line": 49.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-10T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaaw-2026-12-10-026e1e77", "matchup": "Missouri @ Illinois", "pick": "Illinois −21.5", "line": -21.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-10T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},

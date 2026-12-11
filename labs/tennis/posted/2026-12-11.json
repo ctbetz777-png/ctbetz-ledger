@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "Tennis",
+ "date": "2026-12-11",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "tennis-2026-12-11-7950cfae", "matchup": "Moise Kouame v Rei Sakamoto", "pick": "Rei Sakamoto to win", "line": null, "market": "Moneyline", "event": "Next Gen ATP Finals · Group Stage", "tier": "LEAN", "price": -122, "book": "FanDuel", "start": "2026-12-11T09:30:00-05:00", "locked_at": "2026-12-11T05:15:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

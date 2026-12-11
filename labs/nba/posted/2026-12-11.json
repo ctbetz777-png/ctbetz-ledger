@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NBA",
+ "date": "2026-12-11",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nba-2026-12-11-86fc0982", "matchup": "SAS @ BOS", "pick": "Payton Pritchard Over 14.5 points", "line": 14.5, "market": "Points", "event": null, "tier": "TRACKING", "price": 123, "book": "DraftKings", "start": "2026-12-11T20:00:00-05:00", "locked_at": "2026-12-11T16:45:00-05:00", "in_record": false, "result": null, "units": null}
+ ]
+}

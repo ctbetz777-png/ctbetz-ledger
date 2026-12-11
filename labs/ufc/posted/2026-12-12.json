@@ -5,6 +5,8 @@
  "status": "SHADOW",
  "plays": [
  {"id": "ufc-2026-12-12-81b6e0b7", "matchup": "Jacqueline Cavalcanti v Michelle Montague", "pick": "Michelle Montague to win", "line": null, "market": "Moneyline", "event": "W Bantamweight", "tier": "TRACKING", "price": -162, "book": "DraftKings", "start": "2026-12-12T17:00:00-05:00", "locked_at": "2026-12-11T15:01:00-05:00", "in_record": true, "result": null, "units": null},
- {"id": "ufc-2026-12-12-6cfe5923", "matchup": "Malcolm Wellmaker v John Yannis", "pick": "Malcolm Wellmaker to win", "line": null, "market": "Moneyline", "event": "Featherweight", "tier": "TRACKING", "price": -162, "book": "DraftKings", "start": "2026-12-12T17:00:00-05:00", "locked_at": "2026-12-11T15:01:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "ufc-2026-12-12-6cfe5923", "matchup": "Malcolm Wellmaker v John Yannis", "pick": "Malcolm Wellmaker to win", "line": null, "market": "Moneyline", "event": "Featherweight", "tier": "TRACKING", "price": -162, "book": "DraftKings", "start": "2026-12-12T17:00:00-05:00", "locked_at": "2026-12-11T15:01:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "ufc-2026-12-12-3a71500c", "matchup": "Chase Hooper v Chris Padilla", "pick": "Chris Padilla to win", "line": null, "market": "Moneyline", "event": "Lightweight", "tier": "TRACKING", "price": -180, "book": "DraftKings", "start": "2026-12-12T19:00:00-05:00", "locked_at": "2026-12-11T17:03:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "ufc-2026-12-12-2722e88b", "matchup": "Kyler Phillips v Ethyn Ewing", "pick": "Kyler Phillips to win", "line": null, "market": "Moneyline", "event": "Bantamweight", "tier": "TRACKING", "price": 235, "book": "FanDuel", "start": "2026-12-12T19:00:00-05:00", "locked_at": "2026-12-11T17:03:00-05:00", "in_record": true, "result": null, "units": null}
  ]
 }

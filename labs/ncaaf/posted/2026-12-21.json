@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAF",
+ "date": "2026-12-21",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaaf-2026-12-21-bab44676", "matchup": "App State @ Middle Tennessee", "pick": "Middle Tennessee +4.5", "line": 4.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-21T11:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

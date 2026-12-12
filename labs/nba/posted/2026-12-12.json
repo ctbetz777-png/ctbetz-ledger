@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NBA",
+ "date": "2026-12-12",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nba-2026-12-12-ce8674e8", "matchup": "MIL @ MEM", "pick": "Brayden Burries Over 7.5 rebounds", "line": 7.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": 406, "book": "DraftKings", "start": "2026-12-12T17:00:00-05:00", "locked_at": "2026-12-12T13:00:00-05:00", "in_record": false, "result": null, "units": null}
+ ]
+}

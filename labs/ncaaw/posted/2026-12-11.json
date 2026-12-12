@@ -4,6 +4,6 @@
  "date": "2026-12-11",
  "status": "SHADOW",
  "plays": [
- {"id": "ncaaw-2026-12-11-60f59c0a", "matchup": "Michigan @ Maryland", "pick": "Michigan −9.5", "line": -9.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "FanDuel", "start": "2026-12-11T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ {"id": "ncaaw-2026-12-11-60f59c0a", "matchup": "Michigan @ Maryland", "pick": "Michigan −9.5", "line": -9.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "FanDuel", "start": "2026-12-11T19:00:00-05:00", "locked_at": null, "in_record": true, "result": "W", "units": 0.91}
  ]
 }

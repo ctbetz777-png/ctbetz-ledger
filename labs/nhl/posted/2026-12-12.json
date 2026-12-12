@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NHL",
+ "date": "2026-12-12",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nhl-2026-12-12-74a57de8", "matchup": "NJD @ BOS", "pick": "Jack Hughes (NJD) Over 1.5 Points", "line": 1.5, "market": "Points", "event": null, "tier": "PLAY", "price": 140, "book": "ESPN BET", "start": "2026-12-12T13:00:00-05:00", "locked_at": "2026-12-12T10:22:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

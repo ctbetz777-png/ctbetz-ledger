@@ -4,6 +4,10 @@
  "date": "2026-12-14",
  "status": "SHADOW",
  "plays": [
- {"id": "ncaam-2026-12-14-65efd946", "matchup": "Northwestern State @ UT Martin", "pick": "Over 128.5", "line": 128.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2026-12-14T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ {"id": "ncaam-2026-12-14-65efd946", "matchup": "Northwestern State @ UT Martin", "pick": "Over 128.5", "line": 128.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2026-12-14T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-14-e3afb1bd", "matchup": "Arizona State @ Oregon State", "pick": "Oregon State +1.5", "line": 1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -120, "book": "DraftKings", "start": "2026-12-14T22:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-14-ec87c533", "matchup": "Arizona State @ Oregon State", "pick": "Over 151.5", "line": 151.5, "market": "Total", "event": null, "tier": "LEAN", "price": -109, "book": "DraftKings", "start": "2026-12-14T22:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-14-fe6d36ee", "matchup": "Northern Colorado @ Stanford", "pick": "Northern Colorado +22.5", "line": 22.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-14T22:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-14-7cb7ad0a", "matchup": "Northern Colorado @ Stanford", "pick": "Over 139.5", "line": 139.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -111, "book": "DraftKings", "start": "2026-12-14T22:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
  ]
 }

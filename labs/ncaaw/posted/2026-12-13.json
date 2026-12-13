@@ -4,7 +4,7 @@
  "date": "2026-12-13",
  "status": "SHADOW",
  "plays": [
- {"id": "ncaaw-2026-12-13-42082a79", "matchup": "Bowling Green @ Notre Dame", "pick": "Bowling Green +47.5", "line": 47.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-13T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-13-42082a79", "matchup": "Bowling Green @ Notre Dame", "pick": "Bowling Green +47.5", "line": 47.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-13T12:00:00-05:00", "locked_at": null, "in_record": true, "result": "W", "units": 0.91},
  {"id": "ncaaw-2026-12-13-a98cb130", "matchup": "Kentucky @ Le Moyne", "pick": "Kentucky −49.5", "line": -49.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -105, "book": "DraftKings", "start": "2026-12-13T12:00:00-05:00", "locked_at": null, "in_record": true, "result": "W", "units": 0.95},
  {"id": "ncaaw-2026-12-13-be99a1fc", "matchup": "Mount St. Mary's @ Maryland", "pick": "Mount St. Mary's +55.5", "line": 55.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2026-12-13T12:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0},
  {"id": "ncaaw-2026-12-13-53fb184a", "matchup": "Mount St. Mary's @ Maryland", "pick": "Over 149.5", "line": 149.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -105, "book": "DraftKings", "start": "2026-12-13T12:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0},

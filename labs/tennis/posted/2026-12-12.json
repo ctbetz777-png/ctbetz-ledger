@@ -4,6 +4,6 @@
  "date": "2026-12-12",
  "status": "SHADOW",
  "plays": [
- {"id": "tennis-2026-12-12-975b963c", "matchup": "Jan Kumstat v Darwin Blanch", "pick": "Darwin Blanch to win", "line": null, "market": "Moneyline", "event": "Next Gen ATP Finals · Semifinal", "tier": "TRACKING", "price": 275, "book": "FanDuel", "start": "2026-12-12T14:30:00-05:00", "locked_at": "2026-12-12T10:19:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "tennis-2026-12-12-975b963c", "matchup": "Jan Kumstat v Darwin Blanch", "pick": "Darwin Blanch to win", "line": null, "market": "Moneyline", "event": "Next Gen ATP Finals · Semifinal", "tier": "TRACKING", "price": 275, "book": "FanDuel", "start": "2026-12-12T14:30:00-05:00", "locked_at": "2026-12-12T10:19:00-05:00", "in_record": true, "result": "W", "units": 2.75}
  ]
 }

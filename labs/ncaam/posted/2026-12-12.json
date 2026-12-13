@@ -68,6 +68,6 @@
  {"id": "ncaam-2026-12-12-8efa4963", "matchup": "Gonzaga @ Creighton", "pick": "Gonzaga −1.5", "line": -1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2026-12-12T22:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0},
  {"id": "ncaam-2026-12-12-b6f88d2a", "matchup": "Sam Houston @ Nevada", "pick": "Sam Houston +13.5", "line": 13.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-12T22:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0},
  {"id": "ncaam-2026-12-12-0ba2af66", "matchup": "Winthrop @ Utah State", "pick": "Utah State −31.5", "line": -31.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -116, "book": "DraftKings", "start": "2026-12-12T22:00:00-05:00", "locked_at": null, "in_record": true, "result": "W", "units": 0.86},
- {"id": "ncaam-2026-12-12-cfeaa033", "matchup": "SE Louisiana @ Hawai'i", "pick": "Over 136.5", "line": 136.5, "market": "Total", "event": null, "tier": "LEAN", "price": -105, "book": "DraftKings", "start": "2026-12-12T23:59:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ {"id": "ncaam-2026-12-12-cfeaa033", "matchup": "SE Louisiana @ Hawai'i", "pick": "Over 136.5", "line": 136.5, "market": "Total", "event": null, "tier": "LEAN", "price": -105, "book": "DraftKings", "start": "2026-12-12T23:59:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0}
  ]
 }

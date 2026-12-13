@@ -1,0 +1,12 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NHL",
+ "date": "2026-12-13",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nhl-2026-12-13-a051d21b", "matchup": "BOS @ CAR", "pick": "Jackson Blake (CAR) Over 2.5 Shots on goal", "line": 2.5, "market": "SOG", "event": null, "tier": "LEAN", "price": 115, "book": "BetMGM", "start": "2026-12-13T13:00:00-05:00", "locked_at": "2026-12-13T10:24:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-13-20308a0e", "matchup": "BOS @ CAR", "pick": "Jordan Martinook (CAR) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 210, "book": "Bally Bet", "start": "2026-12-13T13:00:00-05:00", "locked_at": "2026-12-13T10:24:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nhl-2026-12-13-f875f4fb", "matchup": "BOS @ CAR", "pick": "Mark Jankowski (CAR) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 175, "book": "Bally Bet", "start": "2026-12-13T13:00:00-05:00", "locked_at": "2026-12-13T10:24:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-13-5a3b64cf", "matchup": "BOS @ CAR", "pick": "William Carrier (CAR) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 165, "book": "BetMGM", "start": "2026-12-13T13:00:00-05:00", "locked_at": "2026-12-13T10:24:00-05:00", "in_record": false, "result": null, "units": null}
+ ]
+}

@@ -4,6 +4,7 @@
  "date": "2026-12-13",
  "status": "SHADOW",
  "plays": [
+ {"id": "nba-2026-12-13-b83af505", "matchup": "BOS @ BKN", "pick": "Mikel Brown Jr. Over 3.5 rebounds", "line": 3.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": 309, "book": "DraftKings", "start": "2026-12-13T15:00:00-05:00", "locked_at": "2026-12-13T12:45:00-05:00", "in_record": false, "result": null, "units": null},
  {"id": "nba-2026-12-13-59f858c0", "matchup": "TOR @ OKC", "pick": "Allen Graves Over 5.5 rebounds", "line": 5.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": 251, "book": "DraftKings", "start": "2026-12-13T15:30:00-05:00", "locked_at": "2026-12-13T11:33:00-05:00", "in_record": false, "result": null, "units": null}
  ]
 }

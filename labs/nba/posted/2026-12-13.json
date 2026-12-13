@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NBA",
+ "date": "2026-12-13",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nba-2026-12-13-59f858c0", "matchup": "TOR @ OKC", "pick": "Allen Graves Over 5.5 rebounds", "line": 5.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": 251, "book": "DraftKings", "start": "2026-12-13T15:30:00-05:00", "locked_at": "2026-12-13T11:33:00-05:00", "in_record": false, "result": null, "units": null}
+ ]
+}

@@ -4,6 +4,6 @@
  "date": "2026-12-13",
  "status": "SHADOW",
  "plays": [
- {"id": "tennis-2026-12-13-5358ccdb", "matchup": "Diana Martynov v Tina Nadine Smith", "pick": "Diana Martynov to win", "line": null, "market": "Moneyline", "event": "Open BLS de Limoges · Qualifying Final", "tier": "TRACKING", "price": 148, "book": "FanDuel", "start": "2026-12-13T09:00:00-05:00", "locked_at": "2026-12-13T04:46:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "tennis-2026-12-13-5358ccdb", "matchup": "Diana Martynov v Tina Nadine Smith", "pick": "Diana Martynov to win", "line": null, "market": "Moneyline", "event": "Open BLS de Limoges · Qualifying Final", "tier": "TRACKING", "price": 148, "book": "FanDuel", "start": "2026-12-13T09:00:00-05:00", "locked_at": "2026-12-13T04:46:00-05:00", "in_record": true, "result": "L", "units": -1.0}
  ]
 }

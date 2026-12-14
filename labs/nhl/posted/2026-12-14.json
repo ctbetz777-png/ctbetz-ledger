@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NHL",
+ "date": "2026-12-14",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nhl-2026-12-14-0317c25d", "matchup": "BUF @ OTT", "pick": "Michael Amadio (OTT) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 128, "book": "Bally Bet", "start": "2026-12-14T14:00:00-05:00", "locked_at": "2026-12-14T11:47:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

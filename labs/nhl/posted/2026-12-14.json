@@ -4,6 +4,9 @@
  "date": "2026-12-14",
  "status": "SHADOW",
  "plays": [
- {"id": "nhl-2026-12-14-0317c25d", "matchup": "BUF @ OTT", "pick": "Michael Amadio (OTT) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 128, "book": "Bally Bet", "start": "2026-12-14T14:00:00-05:00", "locked_at": "2026-12-14T11:47:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "nhl-2026-12-14-0317c25d", "matchup": "BUF @ OTT", "pick": "Michael Amadio (OTT) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 128, "book": "Bally Bet", "start": "2026-12-14T14:00:00-05:00", "locked_at": "2026-12-14T11:47:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-14-4e721641", "matchup": "FLA @ PHI", "pick": "FLA −1.5", "line": -1.5, "market": "Puck line", "event": null, "tier": "LEAN", "price": 220, "book": "FanDuel", "start": "2026-12-14T19:00:00-05:00", "locked_at": "2026-12-14T15:47:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-14-2fb9edd3", "matchup": "EDM @ MTL", "pick": "Alex Newhook (MTL) Over 1.5 Shots on goal", "line": 1.5, "market": "SOG", "event": null, "tier": "LEAN", "price": 125, "book": "DraftKings", "start": "2026-12-14T19:30:00-05:00", "locked_at": "2026-12-14T15:47:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-14-7fa06f93", "matchup": "EDM @ MTL", "pick": "Lane Hutson (MTL) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": -135, "book": "BetMGM", "start": "2026-12-14T19:30:00-05:00", "locked_at": "2026-12-14T15:47:00-05:00", "in_record": true, "result": null, "units": null}
  ]
 }

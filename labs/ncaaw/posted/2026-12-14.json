@@ -4,8 +4,8 @@
  "date": "2026-12-14",
  "status": "SHADOW",
  "plays": [
- {"id": "ncaaw-2026-12-14-9dfcaa25", "matchup": "South Carolina State @ Georgia", "pick": "South Carolina State +46.5", "line": 46.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -120, "book": "BetRivers", "start": "2026-12-14T11:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
- {"id": "ncaaw-2026-12-14-23e04995", "matchup": "South Carolina State @ Georgia", "pick": "Under 128.5", "line": 128.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -122, "book": "BetRivers", "start": "2026-12-14T11:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-14-9dfcaa25", "matchup": "South Carolina State @ Georgia", "pick": "South Carolina State +46.5", "line": 46.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -120, "book": "BetRivers", "start": "2026-12-14T11:00:00-05:00", "locked_at": null, "in_record": true, "result": "W", "units": 0.83},
+ {"id": "ncaaw-2026-12-14-23e04995", "matchup": "South Carolina State @ Georgia", "pick": "Under 128.5", "line": 128.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -122, "book": "BetRivers", "start": "2026-12-14T11:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0},
  {"id": "ncaaw-2026-12-14-5258a58f", "matchup": "Bethune-Cookman @ Florida", "pick": "Under 124.5", "line": 124.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-14T18:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
  ]
 }

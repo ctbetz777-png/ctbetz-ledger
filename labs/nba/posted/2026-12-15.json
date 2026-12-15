@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NBA",
+ "date": "2026-12-15",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nba-2026-12-15-4af9952a", "matchup": "SAS @ CLE", "pick": "Victor Wembanyama Over 29.5 points", "line": 29.5, "market": "Points", "event": null, "tier": "TRACKING", "price": -189, "book": "DraftKings", "start": "2026-12-15T20:00:00-05:00", "locked_at": "2026-12-15T16:05:00-05:00", "in_record": false, "result": null, "units": null}
+ ]
+}

@@ -4,6 +4,6 @@
  "date": "2026-12-14",
  "status": "SHADOW",
  "plays": [
- {"id": "tennis-2026-12-14-7b4c4b48", "matchup": "Lisa Pigato v Aneta Laboutkova", "pick": "Aneta Laboutkova to win", "line": null, "market": "Moneyline", "event": "Open BLS de Limoges · Round 1", "tier": "TRACKING", "price": 215, "book": "BetRivers", "start": "2026-12-14T11:45:00-05:00", "locked_at": "2026-12-14T07:30:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "tennis-2026-12-14-7b4c4b48", "matchup": "Lisa Pigato v Aneta Laboutkova", "pick": "Aneta Laboutkova to win", "line": null, "market": "Moneyline", "event": "Open BLS de Limoges · Round 1", "tier": "TRACKING", "price": 215, "book": "BetRivers", "start": "2026-12-14T11:45:00-05:00", "locked_at": "2026-12-14T07:30:00-05:00", "in_record": true, "result": "L", "units": -1.0}
  ]
 }

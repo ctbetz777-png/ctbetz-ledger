@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAM",
+ "date": "2026-12-16",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaam-2026-12-16-9bfb623a", "matchup": "Alabama @ South Florida", "pick": "South Florida +7.5", "line": 7.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -109, "book": "DraftKings", "start": "2026-12-16T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

@@ -4,7 +4,7 @@
  "date": "2026-12-15",
  "status": "SHADOW",
  "plays": [
- {"id": "ncaaw-2026-12-15-a1d346d5", "matchup": "Stonehill @ LSU", "pick": "Stonehill +72.5", "line": 72.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-15T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-15-a1d346d5", "matchup": "Stonehill @ LSU", "pick": "Stonehill +72.5", "line": 72.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-15T12:00:00-05:00", "locked_at": null, "in_record": true, "result": "W", "units": 0.91},
  {"id": "ncaaw-2026-12-15-a3afcba0", "matchup": "Ole Miss @ Norfolk State", "pick": "Over 126.5", "line": 126.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-15T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaaw-2026-12-15-4b24b763", "matchup": "Robert Morris @ West Virginia", "pick": "Over 133.5", "line": 133.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2026-12-15T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaaw-2026-12-15-3928fc0c", "matchup": "Mercyhurst @ Minnesota", "pick": "Mercyhurst +42.5", "line": 42.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2026-12-15T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}

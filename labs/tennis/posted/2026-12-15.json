@@ -4,6 +4,7 @@
  "date": "2026-12-15",
  "status": "SHADOW",
  "plays": [
- {"id": "tennis-2026-12-15-0c3a4fe8", "matchup": "Mia Ristic v Polina Iatcenko", "pick": "Mia Ristic to win", "line": null, "market": "Moneyline", "event": "Open BLS de Limoges · Round 1", "tier": "TRACKING", "price": 138, "book": "FanDuel", "start": "2026-12-15T04:00:00-05:00", "locked_at": "2026-12-14T23:48:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "tennis-2026-12-15-0c3a4fe8", "matchup": "Mia Ristic v Polina Iatcenko", "pick": "Mia Ristic to win", "line": null, "market": "Moneyline", "event": "Open BLS de Limoges · Round 1", "tier": "TRACKING", "price": 138, "book": "FanDuel", "start": "2026-12-15T04:00:00-05:00", "locked_at": "2026-12-14T23:48:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "tennis-2026-12-15-ce53325d", "matchup": "Samira De Stefano v Ekaterine Gorgodze", "pick": "Ekaterine Gorgodze to win", "line": null, "market": "Moneyline", "event": "Open BLS de Limoges · Round 1", "tier": "TRACKING", "price": 290, "book": "FanDuel", "start": "2026-12-15T05:30:00-05:00", "locked_at": "2026-12-15T01:16:00-05:00", "in_record": true, "result": null, "units": null}
  ]
 }

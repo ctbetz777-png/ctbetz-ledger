@@ -4,6 +4,11 @@
  "date": "2026-12-16",
  "status": "SHADOW",
  "plays": [
- {"id": "nhl-2026-12-16-fd906003", "matchup": "NYR @ PHI", "pick": "Trevor Zegras (PHI) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 105, "book": "BetMGM", "start": "2026-12-16T19:30:00-05:00", "locked_at": "2026-12-16T16:15:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "nhl-2026-12-16-fd906003", "matchup": "NYR @ PHI", "pick": "Trevor Zegras (PHI) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 105, "book": "BetMGM", "start": "2026-12-16T19:30:00-05:00", "locked_at": "2026-12-16T16:15:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-16-277338d0", "matchup": "NYI @ COL", "pick": "Cale Makar (COL) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 200, "book": "BetMGM", "start": "2026-12-16T21:00:00-05:00", "locked_at": "2026-12-16T17:48:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-16-9ea5bd91", "matchup": "VAN @ ANA", "pick": "Jonathan Lekkerimäki (VAN) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 105, "book": "BetMGM", "start": "2026-12-16T21:00:00-05:00", "locked_at": "2026-12-16T17:48:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-16-15f9fffb", "matchup": "SJS @ VGK", "pick": "Luca Cagnoni (SJS) Over 1.5 Shots on goal", "line": 1.5, "market": "SOG", "event": null, "tier": "LEAN", "price": 135, "book": "DraftKings", "start": "2026-12-16T22:00:00-05:00", "locked_at": "2026-12-16T17:48:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-16-4befee7f", "matchup": "SJS @ VGK", "pick": "Mason Marchment (SJS) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 135, "book": "Bally Bet", "start": "2026-12-16T22:00:00-05:00", "locked_at": "2026-12-16T17:48:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-16-11fd0621", "matchup": "SJS @ VGK", "pick": "William Karlsson (VGK) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": -111, "book": "BetMGM", "start": "2026-12-16T22:00:00-05:00", "locked_at": "2026-12-16T17:48:00-05:00", "in_record": false, "result": null, "units": null}
  ]
 }

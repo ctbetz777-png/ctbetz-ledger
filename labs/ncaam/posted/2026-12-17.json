@@ -1,0 +1,18 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAM",
+ "date": "2026-12-17",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaam-2026-12-17-4eada79d", "matchup": "Coppin State @ Liberty", "pick": "Over 135.5", "line": 135.5, "market": "Total", "event": null, "tier": "LEAN", "price": -109, "book": "DraftKings", "start": "2026-12-17T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-17-93491e70", "matchup": "Holy Cross @ Texas A&M", "pick": "Holy Cross +41.5", "line": 41.5, "market": "Spread", "event": null, "tier": "LEAN", "price": -107, "book": "DraftKings", "start": "2026-12-17T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-17-f9ff92c0", "matchup": "Holy Cross @ Texas A&M", "pick": "Under 162.5", "line": 162.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -113, "book": "DraftKings", "start": "2026-12-17T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-17-62b358c6", "matchup": "Manhattan @ Wagner", "pick": "Wagner −2.5", "line": -2.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -111, "book": "DraftKings", "start": "2026-12-17T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-17-ee3b99a4", "matchup": "Mount St. Mary's @ Nebraska", "pick": "Nebraska −34.5", "line": -34.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -109, "book": "DraftKings", "start": "2026-12-17T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-17-c34e8bd2", "matchup": "Mount St. Mary's @ Nebraska", "pick": "Under 145.5", "line": 145.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-17T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-17-bdfc432e", "matchup": "Bethune-Cookman @ Iowa", "pick": "Bethune−Cookman +25.5", "line": 25.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -114, "book": "DraftKings", "start": "2026-12-17T21:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-17-762b4caa", "matchup": "Bethune-Cookman @ Iowa", "pick": "Over 140.5", "line": 140.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -114, "book": "DraftKings", "start": "2026-12-17T21:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-17-4a15c000", "matchup": "Jackson State @ Oklahoma", "pick": "Jackson State +29.5", "line": 29.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2026-12-17T21:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-17-ee68aef7", "matchup": "Cleveland State @ Oregon State", "pick": "Over 156.5", "line": 156.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -111, "book": "DraftKings", "start": "2026-12-17T21:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

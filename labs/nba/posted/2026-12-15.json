@@ -4,8 +4,8 @@
  "date": "2026-12-15",
  "status": "SHADOW",
  "plays": [
- {"id": "nba-2026-12-15-f5a90739", "matchup": "SAS @ CLE", "pick": "Sam Merrill Over 9.5 points", "line": 9.5, "market": "Points", "event": null, "tier": "LEAN", "price": 169, "book": "DraftKings", "start": "2026-12-15T20:00:00-05:00", "locked_at": "2026-12-15T19:50:00-05:00", "in_record": true, "result": null, "units": null},
- {"id": "nba-2026-12-15-4af9952a", "matchup": "SAS @ CLE", "pick": "Victor Wembanyama Over 29.5 points", "line": 29.5, "market": "Points", "event": null, "tier": "TRACKING", "price": -189, "book": "DraftKings", "start": "2026-12-15T20:00:00-05:00", "locked_at": "2026-12-15T16:05:00-05:00", "in_record": false, "result": null, "units": null},
- {"id": "nba-2026-12-15-fa5b4d63", "matchup": "DEN @ POR", "pick": "Aaron Gordon Over 9.5 points", "line": 9.5, "market": "Points", "event": null, "tier": "LEAN", "price": 102, "book": "DraftKings", "start": "2026-12-15T23:00:00-05:00", "locked_at": "2026-12-15T22:09:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "nba-2026-12-15-f5a90739", "matchup": "SAS @ CLE", "pick": "Sam Merrill Over 9.5 points", "line": 9.5, "market": "Points", "event": null, "tier": "LEAN", "price": 169, "book": "DraftKings", "start": "2026-12-15T20:00:00-05:00", "locked_at": "2026-12-15T19:50:00-05:00", "in_record": true, "result": "W", "units": 1.69},
+ {"id": "nba-2026-12-15-4af9952a", "matchup": "SAS @ CLE", "pick": "Victor Wembanyama Over 29.5 points", "line": 29.5, "market": "Points", "event": null, "tier": "TRACKING", "price": -189, "book": "DraftKings", "start": "2026-12-15T20:00:00-05:00", "locked_at": "2026-12-15T16:05:00-05:00", "in_record": false, "result": "W", "units": 0.56},
+ {"id": "nba-2026-12-15-fa5b4d63", "matchup": "DEN @ POR", "pick": "Aaron Gordon Over 9.5 points", "line": 9.5, "market": "Points", "event": null, "tier": "LEAN", "price": 102, "book": "DraftKings", "start": "2026-12-15T23:00:00-05:00", "locked_at": "2026-12-15T22:09:00-05:00", "in_record": true, "result": "L", "units": -1.0}
  ]
 }

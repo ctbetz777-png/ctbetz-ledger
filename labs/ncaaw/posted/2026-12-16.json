@@ -4,7 +4,7 @@
  "date": "2026-12-16",
  "status": "SHADOW",
  "plays": [
- {"id": "ncaaw-2026-12-16-9520dead", "matchup": "Duke @ UCLA", "pick": "Duke +3.5", "line": 3.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "FanDuel", "start": "2026-12-16T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
- {"id": "ncaaw-2026-12-16-185d797a", "matchup": "Duke @ UCLA", "pick": "Over 123.5", "line": 123.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "FanDuel", "start": "2026-12-16T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ {"id": "ncaaw-2026-12-16-9520dead", "matchup": "Duke @ UCLA", "pick": "Duke +3.5", "line": 3.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "FanDuel", "start": "2026-12-16T19:00:00-05:00", "locked_at": null, "in_record": true, "result": "W", "units": 0.91},
+ {"id": "ncaaw-2026-12-16-185d797a", "matchup": "Duke @ UCLA", "pick": "Over 123.5", "line": 123.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "FanDuel", "start": "2026-12-16T19:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0}
  ]
 }

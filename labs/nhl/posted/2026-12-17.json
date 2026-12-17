@@ -1,0 +1,18 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NHL",
+ "date": "2026-12-17",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nhl-2026-12-17-c840977e", "matchup": "CGY @ TBL", "pick": "Charle-Edouard D'Astous (TBL) Over 1.5 Shots on goal", "line": 1.5, "market": "SOG", "event": null, "tier": "LEAN", "price": 125, "book": "DraftKings", "start": "2026-12-17T19:00:00-05:00", "locked_at": "2026-12-17T15:46:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-17-5e5b485e", "matchup": "CGY @ TBL", "pick": "Jake Guentzel (TBL) Over 1.5 Points", "line": 1.5, "market": "Points", "event": null, "tier": "PLAY", "price": 148, "book": "Bally Bet", "start": "2026-12-17T19:00:00-05:00", "locked_at": "2026-12-17T15:46:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-17-dd89a953", "matchup": "DET @ WSH", "pick": "Martin Fehervary (WSH) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 235, "book": "Bally Bet", "start": "2026-12-17T19:00:00-05:00", "locked_at": "2026-12-17T15:46:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-17-c064d898", "matchup": "DET @ WSH", "pick": "Rasmus Sandin (WSH) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 195, "book": "Bally Bet", "start": "2026-12-17T19:00:00-05:00", "locked_at": "2026-12-17T15:46:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nhl-2026-12-17-72ce175f", "matchup": "LAK @ PIT", "pick": "Ben Kindel (PIT) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 128, "book": "Bally Bet", "start": "2026-12-17T19:00:00-05:00", "locked_at": "2026-12-17T15:46:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-17-b7ed7eed", "matchup": "SEA @ CBJ", "pick": "Kent Johnson (CBJ) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 155, "book": "DraftKings", "start": "2026-12-17T19:00:00-05:00", "locked_at": "2026-12-17T15:46:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-17-2f1e7104", "matchup": "STL @ BOS", "pick": "Morgan Geekie (BOS) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": -132, "book": "Bally Bet", "start": "2026-12-17T19:00:00-05:00", "locked_at": "2026-12-17T15:46:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-17-432ad374", "matchup": "TOR @ NJD", "pick": "Gavin McKenna (TOR) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 132, "book": "Bally Bet", "start": "2026-12-17T19:30:00-05:00", "locked_at": "2026-12-17T15:46:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-17-3b93c8e5", "matchup": "TOR @ NJD", "pick": "Nico Hischier (NJD) Over 2.5 Shots on goal", "line": 2.5, "market": "SOG", "event": null, "tier": "LEAN", "price": 135, "book": "BetMGM", "start": "2026-12-17T19:30:00-05:00", "locked_at": "2026-12-17T15:46:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-17-b04a61d4", "matchup": "DAL @ EDM", "pick": "Jason Robertson (DAL) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 165, "book": "Bally Bet", "start": "2026-12-17T20:00:00-05:00", "locked_at": "2026-12-17T15:46:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

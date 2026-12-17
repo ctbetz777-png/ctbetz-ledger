@@ -5,6 +5,7 @@
  "status": "SHADOW",
  "plays": [
  {"id": "nba-2026-12-17-0d6bb4e8", "matchup": "DAL @ PHI", "pick": "Joel Embiid Over 19.5 points", "line": 19.5, "market": "Points", "event": null, "tier": "LEAN", "price": -135, "book": "DraftKings", "start": "2026-12-17T19:00:00-05:00", "locked_at": "2026-12-17T15:06:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nba-2026-12-17-0f2dd283", "matchup": "POR @ IND", "pick": "Deni Avdija Over 7.5 rebounds", "line": 7.5, "market": "Rebounds", "event": null, "tier": "LEAN", "price": 124, "book": "DraftKings", "start": "2026-12-17T19:00:00-05:00", "locked_at": "2026-12-17T17:57:00-05:00", "in_record": true, "result": null, "units": null},
  {"id": "nba-2026-12-17-28bcad72", "matchup": "POR @ IND", "pick": "Deni Avdija Over 9.5 rebounds", "line": 9.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": 343, "book": "DraftKings", "start": "2026-12-17T19:00:00-05:00", "locked_at": "2026-12-17T15:06:00-05:00", "in_record": false, "result": null, "units": null},
  {"id": "nba-2026-12-17-9e5f37b4", "matchup": "ATL @ DEN", "pick": "DeMar DeRozan Over 14.5 points", "line": 14.5, "market": "Points", "event": null, "tier": "TRACKING", "price": 221, "book": "DraftKings", "start": "2026-12-17T21:00:00-05:00", "locked_at": "2026-12-17T17:10:00-05:00", "in_record": false, "result": null, "units": null}
  ]

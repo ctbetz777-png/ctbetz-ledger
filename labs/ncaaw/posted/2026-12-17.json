@@ -1,0 +1,22 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAW",
+ "date": "2026-12-17",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaaw-2026-12-17-a56be335", "matchup": "Sam Houston @ Texas A&M", "pick": "Sam Houston +11.5", "line": 11.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "FanDuel", "start": "2026-12-17T15:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-17-645514f2", "matchup": "Sam Houston @ Texas A&M", "pick": "Under 125.5", "line": 125.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "FanDuel", "start": "2026-12-17T15:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-17-c0b76c91", "matchup": "Jacksonville @ Georgia", "pick": "Jacksonville +23.5", "line": 23.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "FanDuel", "start": "2026-12-17T16:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-17-2996d0a4", "matchup": "Jackson State @ Auburn", "pick": "Jackson State +31.5", "line": 31.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "FanDuel", "start": "2026-12-17T17:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-17-66625b8a", "matchup": "Georgia Tech @ North Carolina", "pick": "North Carolina −15.5", "line": -15.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-17T18:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-17-ea20be21", "matchup": "NC State @ Florida State", "pick": "Under 137.5", "line": 137.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-17T18:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-17-a1a39a78", "matchup": "Norfolk State @ Florida", "pick": "Florida −23.5", "line": -23.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2026-12-17T18:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-17-1608ccfd", "matchup": "Norfolk State @ Florida", "pick": "Under 126.5", "line": 126.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-17T18:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-17-c644a407", "matchup": "Davidson @ Georgetown", "pick": "Over 122.5", "line": 122.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2026-12-17T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-17-f8d9c990", "matchup": "Northern Kentucky @ Louisville", "pick": "Northern Kentucky +55.5", "line": 55.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-17T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-17-639af586", "matchup": "Jacksonville State @ Missouri", "pick": "Jacksonville State +30.5", "line": 30.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2026-12-17T19:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-17-3133ca0f", "matchup": "Jacksonville State @ Missouri", "pick": "Over 141.5", "line": 141.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-17T19:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-17-bd9807b8", "matchup": "Santa Clara @ Washington", "pick": "Over 145.5", "line": 145.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2026-12-17T22:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-17-9e800ca3", "matchup": "Santa Clara @ Washington", "pick": "Santa Clara +21.5", "line": 21.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2026-12-17T22:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

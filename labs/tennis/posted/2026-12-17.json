@@ -4,6 +4,7 @@
  "date": "2026-12-17",
  "status": "SHADOW",
  "plays": [
- {"id": "tennis-2026-12-17-8d5d11b7", "matchup": "Jessika Ponchet v Anna-Lena Friedsam", "pick": "Anna-Lena Friedsam to win", "line": null, "market": "Moneyline", "event": "Open BLS de Limoges · Round 2", "tier": "TRACKING", "price": 128, "book": "FanDuel", "start": "2026-12-17T08:00:00-05:00", "locked_at": "2026-12-17T03:48:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "tennis-2026-12-17-8d5d11b7", "matchup": "Jessika Ponchet v Anna-Lena Friedsam", "pick": "Anna-Lena Friedsam to win", "line": null, "market": "Moneyline", "event": "Open BLS de Limoges · Round 2", "tier": "TRACKING", "price": 128, "book": "FanDuel", "start": "2026-12-17T08:00:00-05:00", "locked_at": "2026-12-17T03:48:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "tennis-2026-12-17-f99be4b9", "matchup": "Alice Tubello v Sara Sorribes Tormo", "pick": "Alice Tubello to win", "line": null, "market": "Moneyline", "event": "Open BLS de Limoges · Round 2", "tier": "TRACKING", "price": -112, "book": "FanDuel", "start": "2026-12-17T12:00:00-05:00", "locked_at": "2026-12-17T07:47:00-05:00", "in_record": true, "result": null, "units": null}
  ]
 }

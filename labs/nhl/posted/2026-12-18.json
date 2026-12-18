@@ -4,6 +4,11 @@
  "date": "2026-12-18",
  "status": "SHADOW",
  "plays": [
- {"id": "nhl-2026-12-18-d1e92896", "matchup": "CHI @ OTT", "pick": "Andre Burakovsky (OTT) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 130, "book": "BetMGM", "start": "2026-12-18T13:00:00-05:00", "locked_at": "2026-12-18T10:32:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "nhl-2026-12-18-d1e92896", "matchup": "CHI @ OTT", "pick": "Andre Burakovsky (OTT) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 130, "book": "BetMGM", "start": "2026-12-18T13:00:00-05:00", "locked_at": "2026-12-18T10:32:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-18-865c35a3", "matchup": "DET @ PHI", "pick": "Trevor Zegras (PHI) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 105, "book": "BetMGM", "start": "2026-12-18T19:00:00-05:00", "locked_at": "2026-12-18T15:49:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-18-a3ae5332", "matchup": "NSH @ NYR", "pick": "Vladislav Gavrikov (NYR) Over 1.5 Shots on goal", "line": 1.5, "market": "SOG", "event": null, "tier": "LEAN", "price": 120, "book": "Bally Bet", "start": "2026-12-18T19:00:00-05:00", "locked_at": "2026-12-18T15:49:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-18-41702c70", "matchup": "SEA @ PIT", "pick": "Kaapo Kakko (SEA) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 123, "book": "Bally Bet", "start": "2026-12-18T19:00:00-05:00", "locked_at": "2026-12-18T15:49:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-18-9b006536", "matchup": "MTL @ BUF", "pick": "Tage Thompson (BUF) Over 1.5 Points", "line": 1.5, "market": "Points", "event": null, "tier": "PLAY", "price": 220, "book": "FanDuel", "start": "2026-12-18T19:30:00-05:00", "locked_at": "2026-12-18T15:49:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-18-0f047d4b", "matchup": "ANA @ MIN", "pick": "Matt Boldy (MIN) Over 1.5 Points", "line": 1.5, "market": "Points", "event": null, "tier": "PLAY", "price": 150, "book": "ESPN BET", "start": "2026-12-18T20:00:00-05:00", "locked_at": "2026-12-18T15:49:00-05:00", "in_record": true, "result": null, "units": null}
  ]
 }

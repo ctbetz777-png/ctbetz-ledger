@@ -1,0 +1,11 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NBA",
+ "date": "2026-12-18",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nba-2026-12-18-a1d2d65e", "matchup": "GSW @ TOR", "pick": "Brandin Podziemski Over 24.5 points", "line": 24.5, "market": "Points", "event": null, "tier": "TRACKING", "price": 770, "book": "DraftKings", "start": "2026-12-18T19:00:00-05:00", "locked_at": "2026-12-18T15:04:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nba-2026-12-18-d80d4ae4", "matchup": "NYK @ WAS", "pick": "Trae Young Over 14.5 points", "line": 14.5, "market": "Points", "event": null, "tier": "TRACKING", "price": -141, "book": "DraftKings", "start": "2026-12-18T19:00:00-05:00", "locked_at": "2026-12-18T15:04:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nba-2026-12-18-60020c82", "matchup": "OKC @ CHA", "pick": "Aday Mara Over 11.5 rebounds", "line": 11.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": 497, "book": "DraftKings", "start": "2026-12-18T19:00:00-05:00", "locked_at": "2026-12-18T15:04:00-05:00", "in_record": false, "result": null, "units": null}
+ ]
+}

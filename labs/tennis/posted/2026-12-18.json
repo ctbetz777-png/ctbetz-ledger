@@ -4,7 +4,7 @@
  "date": "2026-12-18",
  "status": "SHADOW",
  "plays": [
- {"id": "tennis-2026-12-18-bfe249a4", "matchup": "Lisa Pigato v Greet Minnen", "pick": "Lisa Pigato to win", "line": null, "market": "Moneyline", "event": "Open BLS de Limoges · Quarterfinal", "tier": "PLAY", "price": 255, "book": "BetRivers", "start": "2026-12-18T05:30:00-05:00", "locked_at": "2026-12-18T01:26:00-05:00", "in_record": true, "result": null, "units": null},
- {"id": "tennis-2026-12-18-1e2b1026", "matchup": "Joanna Garland v Jessika Ponchet", "pick": "Joanna Garland to win", "line": null, "market": "Moneyline", "event": "Open BLS de Limoges · Quarterfinal", "tier": "TRACKING", "price": -200, "book": "BetRivers", "start": "2026-12-18T07:00:00-05:00", "locked_at": "2026-12-18T02:48:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "tennis-2026-12-18-bfe249a4", "matchup": "Lisa Pigato v Greet Minnen", "pick": "Lisa Pigato to win", "line": null, "market": "Moneyline", "event": "Open BLS de Limoges · Quarterfinal", "tier": "PLAY", "price": 255, "book": "BetRivers", "start": "2026-12-18T05:30:00-05:00", "locked_at": "2026-12-18T01:26:00-05:00", "in_record": true, "result": "L", "units": -1.0},
+ {"id": "tennis-2026-12-18-1e2b1026", "matchup": "Joanna Garland v Jessika Ponchet", "pick": "Joanna Garland to win", "line": null, "market": "Moneyline", "event": "Open BLS de Limoges · Quarterfinal", "tier": "TRACKING", "price": -200, "book": "BetRivers", "start": "2026-12-18T07:00:00-05:00", "locked_at": "2026-12-18T02:48:00-05:00", "in_record": true, "result": "W", "units": 0.5}
  ]
 }

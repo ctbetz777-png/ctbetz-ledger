@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NBA",
+ "date": "2026-12-19",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nba-2026-12-19-fa6f9622", "matchup": "POR @ CHA", "pick": "Ja Morant Over 5.5 rebounds", "line": 5.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": 552, "book": "DraftKings", "start": "2026-12-19T18:00:00-05:00", "locked_at": "2026-12-19T14:10:00-05:00", "in_record": false, "result": null, "units": null}
+ ]
+}

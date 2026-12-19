@@ -4,6 +4,9 @@
  "date": "2026-12-20",
  "status": "SHADOW",
  "plays": [
+ {"id": "ncaam-2026-12-20-8369163f", "matchup": "Portland State @ Oregon", "pick": "Portland State +14.5", "line": 14.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -109, "book": "DraftKings", "start": "2026-12-20T16:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-20-0fc88eab", "matchup": "Omaha @ Kent State", "pick": "Omaha +9.5", "line": 9.5, "market": "Spread", "event": null, "tier": "LEAN", "price": -106, "book": "DraftKings", "start": "2026-12-20T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-20-86b89630", "matchup": "San Diego @ Arizona State", "pick": "Over 141.5", "line": 141.5, "market": "Total", "event": null, "tier": "LEAN", "price": -109, "book": "DraftKings", "start": "2026-12-20T19:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaam-2026-12-20-9beb208f", "matchup": "Illinois @ Missouri", "pick": "Illinois −19.5", "line": -19.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -116, "book": "DraftKings", "start": "2026-12-20T19:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
  ]
 }

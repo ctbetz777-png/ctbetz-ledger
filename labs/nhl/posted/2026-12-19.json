@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NHL",
+ "date": "2026-12-19",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nhl-2026-12-19-36ad9106", "matchup": "UTA @ EDM", "pick": "Vincent Trocheck (UTA) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 123, "book": "Bally Bet", "start": "2026-12-19T15:30:00-05:00", "locked_at": "2026-12-19T12:18:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

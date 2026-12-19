@@ -1,0 +1,17 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NFL",
+ "date": "2026-12-19",
+ "status": "LIVE TEST",
+ "plays": [
+ {"id": "nfl-2026-12-19-72a76b14", "matchup": "SEA @ PHI", "pick": "AJ Barner Under 2.5 Receptions", "line": 2.5, "market": "Receptions", "event": null, "tier": "LEAN", "price": -137, "book": "DraftKings", "start": "2026-12-19T17:00:00-05:00", "locked_at": "2026-12-19T14:00:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-19-a4bd3545", "matchup": "SEA @ PHI", "pick": "Cooper Kupp Over 1.5 Receptions", "line": 1.5, "market": "Receptions", "event": null, "tier": "LEAN", "price": -128, "book": "DraftKings", "start": "2026-12-19T17:00:00-05:00", "locked_at": "2026-12-19T14:00:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-19-6a26ab10", "matchup": "SEA @ PHI", "pick": "DeVonta Smith Under 5.5 Receptions", "line": 5.5, "market": "Receptions", "event": null, "tier": "LEAN", "price": -147, "book": "DraftKings", "start": "2026-12-19T17:00:00-05:00", "locked_at": "2026-12-19T14:00:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-19-acf11d18", "matchup": "SEA @ PHI", "pick": "Elijah Moore Under 1.5 Receptions", "line": 1.5, "market": "Receptions", "event": null, "tier": "LEAN", "price": -154, "book": "FanDuel", "start": "2026-12-19T17:00:00-05:00", "locked_at": "2026-12-19T14:00:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-19-25da8ff7", "matchup": "SEA @ PHI", "pick": "Joe Milton Under 173.5 Pass Yds", "line": 173.5, "market": "Pass Yds", "event": null, "tier": "LEAN", "price": -118, "book": "BetRivers", "start": "2026-12-19T17:00:00-05:00", "locked_at": "2026-12-19T14:00:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-19-71ebd403", "matchup": "SEA @ PHI", "pick": "Joe Milton Under 19.5 Rush Yds", "line": 19.5, "market": "Rush Yds", "event": null, "tier": "LEAN", "price": -112, "book": "BetRivers", "start": "2026-12-19T17:00:00-05:00", "locked_at": "2026-12-19T14:00:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-19-8143b9a2", "matchup": "SEA @ PHI", "pick": "Sam Darnold Over 4.5 Rush Yds", "line": 4.5, "market": "Rush Yds", "event": null, "tier": "LEAN", "price": -124, "book": "BetRivers", "start": "2026-12-19T17:00:00-05:00", "locked_at": "2026-12-19T14:00:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-19-538cf604", "matchup": "SEA @ PHI", "pick": "Sam Darnold Under 214.5 Pass Yds", "line": 214.5, "market": "Pass Yds", "event": null, "tier": "LEAN", "price": -111, "book": "DraftKings", "start": "2026-12-19T17:00:00-05:00", "locked_at": "2026-12-19T14:00:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-19-249133e2", "matchup": "SEA @ PHI", "pick": "Zach Charbonnet Under 2.5 Receptions", "line": 2.5, "market": "Receptions", "event": null, "tier": "LEAN", "price": -178, "book": "DraftKings", "start": "2026-12-19T17:00:00-05:00", "locked_at": "2026-12-19T14:00:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

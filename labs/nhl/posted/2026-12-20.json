@@ -1,0 +1,10 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NHL",
+ "date": "2026-12-20",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nhl-2026-12-20-d53e6981", "matchup": "OTT @ CHI", "pick": "Dylan Cozens (OTT) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 112, "book": "Bally Bet", "start": "2026-12-20T08:00:00-05:00", "locked_at": "2026-12-20T06:01:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nhl-2026-12-20-3e917f53", "matchup": "OTT @ CHI", "pick": "Tim Stützle (OTT) Over 1.5 Points", "line": 1.5, "market": "Points", "event": null, "tier": "PLAY", "price": 160, "book": "BetMGM", "start": "2026-12-20T08:00:00-05:00", "locked_at": "2026-12-20T06:01:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

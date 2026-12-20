@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAF",
+ "date": "2027-01-01",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaaf-2027-01-01-5cff8f98", "matchup": "BYU @ Georgia", "pick": "BYU +17.5", "line": 17.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2027-01-01T16:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

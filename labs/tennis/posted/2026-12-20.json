@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "Tennis",
+ "date": "2026-12-20",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "tennis-2026-12-20-c33c9b6e", "matchup": "Ekaterina Alexandrova v Joanna Garland", "pick": "Ekaterina Alexandrova to win", "line": null, "market": "Moneyline", "event": "Open BLS de Limoges · Final", "tier": "TRACKING", "price": -186, "book": "BetRivers", "start": "2026-12-20T09:30:00-05:00", "locked_at": "2026-12-20T05:27:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

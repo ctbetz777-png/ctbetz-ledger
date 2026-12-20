@@ -4,7 +4,7 @@
  "date": "2026-12-20",
  "status": "SHADOW",
  "plays": [
- {"id": "ncaam-2026-12-20-97c29c1c", "matchup": "New Haven @ Boston College", "pick": "New Haven +25.5", "line": 25.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-20T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-20-97c29c1c", "matchup": "New Haven @ Boston College", "pick": "New Haven +25.5", "line": 25.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-20T12:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0},
  {"id": "ncaam-2026-12-20-4ee85747", "matchup": "Siena @ Colgate", "pick": "Colgate +3.5", "line": 3.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -119, "book": "DraftKings", "start": "2026-12-20T12:00:00-05:00", "locked_at": null, "in_record": true, "result": "W", "units": 0.84},
  {"id": "ncaam-2026-12-20-e3840498", "matchup": "Siena @ Colgate", "pick": "Under 164.5", "line": 164.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-20T12:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0},
  {"id": "ncaam-2026-12-20-b2f3e4ca", "matchup": "Boston University @ UMass Lowell", "pick": "Over 140.5", "line": 140.5, "market": "Total", "event": null, "tier": "LEAN", "price": -105, "book": "DraftKings", "start": "2026-12-20T13:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},

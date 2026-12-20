@@ -6,6 +6,7 @@
  "plays": [
  {"id": "nba-2026-12-20-20646acc", "matchup": "WAS @ BKN", "pick": "Danny Wolf Under 5.5 rebounds", "line": 5.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": 109, "book": "DraftKings", "start": "2026-12-20T15:00:00-05:00", "locked_at": "2026-12-20T12:05:00-05:00", "in_record": false, "result": null, "units": null},
  {"id": "nba-2026-12-20-44cb5055", "matchup": "HOU @ TOR", "pick": "Marcus Smart Over 3.5 rebounds", "line": 3.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": 379, "book": "DraftKings", "start": "2026-12-20T15:30:00-05:00", "locked_at": "2026-12-20T12:21:00-05:00", "in_record": false, "result": null, "units": null},
- {"id": "nba-2026-12-20-9c0477e3", "matchup": "PHX @ MEM", "pick": "Oso Ighodaro Over 9.5 points", "line": 9.5, "market": "Points", "event": null, "tier": "TRACKING", "price": 554, "book": "DraftKings", "start": "2026-12-20T16:00:00-05:00", "locked_at": "2026-12-20T12:05:00-05:00", "in_record": false, "result": null, "units": null}
+ {"id": "nba-2026-12-20-9c0477e3", "matchup": "PHX @ MEM", "pick": "Oso Ighodaro Over 9.5 points", "line": 9.5, "market": "Points", "event": null, "tier": "TRACKING", "price": 554, "book": "DraftKings", "start": "2026-12-20T16:00:00-05:00", "locked_at": "2026-12-20T12:05:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nba-2026-12-20-ce923a97", "matchup": "SAC @ MIA", "pick": "Bam Adebayo Over 11.5 rebounds", "line": 11.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": 415, "book": "DraftKings", "start": "2026-12-20T18:00:00-05:00", "locked_at": "2026-12-20T14:03:00-05:00", "in_record": false, "result": null, "units": null}
  ]
 }

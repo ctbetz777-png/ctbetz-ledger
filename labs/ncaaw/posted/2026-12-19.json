@@ -4,7 +4,7 @@
  "date": "2026-12-19",
  "status": "SHADOW",
  "plays": [
- {"id": "ncaaw-2026-12-19-303e9a56", "matchup": "South Carolina @ UCLA", "pick": "South Carolina −10.5", "line": -10.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-19T20:30:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-19-303e9a56", "matchup": "South Carolina @ UCLA", "pick": "South Carolina −10.5", "line": -10.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-19T20:30:00-05:00", "locked_at": null, "in_record": true, "result": "W", "units": 0.89},
  {"id": "ncaaw-2026-12-19-ab882dd6", "matchup": "USC @ Notre Dame", "pick": "Notre Dame +5.5", "line": 5.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-19T23:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaaw-2026-12-19-c27dd442", "matchup": "USC @ Notre Dame", "pick": "Over 154.5", "line": 154.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-19T23:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
  ]

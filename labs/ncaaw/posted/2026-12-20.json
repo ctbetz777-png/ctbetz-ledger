@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAW",
+ "date": "2026-12-20",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaaw-2026-12-20-b610603c", "matchup": "UConn @ LSU", "pick": "Under 147.5", "line": 147.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -114, "book": "BetRivers", "start": "2026-12-20T13:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

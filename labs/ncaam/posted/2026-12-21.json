@@ -4,6 +4,7 @@
  "date": "2026-12-21",
  "status": "SHADOW",
  "plays": [
+ {"id": "ncaam-2026-12-21-f1eda761", "matchup": "New Orleans @ Incarnate Word", "pick": "Over 144.5", "line": 144.5, "market": "Total", "event": null, "tier": "LEAN", "price": -106, "book": "DraftKings", "start": "2026-12-21T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaam-2026-12-21-b2600e94", "matchup": "South Carolina Upstate @ Miami", "pick": "South Carolina Upstate +41.5", "line": 41.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -116, "book": "DraftKings", "start": "2026-12-21T13:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaam-2026-12-21-a8fb1bea", "matchup": "App State @ Grambling", "pick": "App State −4.5", "line": -4.5, "market": "Spread", "event": null, "tier": "LEAN", "price": -107, "book": "DraftKings", "start": "2026-12-21T14:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaam-2026-12-21-374e9744", "matchup": "Le Moyne @ Notre Dame", "pick": "Le Moyne +28.5", "line": 28.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -113, "book": "DraftKings", "start": "2026-12-21T14:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},

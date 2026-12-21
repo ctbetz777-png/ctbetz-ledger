@@ -1,0 +1,20 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAW",
+ "date": "2026-12-21",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaaw-2026-12-21-1baea1d5", "matchup": "Detroit Mercy @ Michigan", "pick": "Michigan −56.5", "line": -56.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-21T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-21-2d54dadc", "matchup": "Detroit Mercy @ Michigan", "pick": "Over 151.5", "line": 151.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-21T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-21-d65ca00f", "matchup": "Radford @ Virginia Tech", "pick": "Radford +29.5", "line": 29.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2026-12-21T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-21-7e34acf6", "matchup": "Tennessee State @ Vanderbilt", "pick": "Tennessee State +52.5", "line": 52.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-21T13:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-21-aabe0340", "matchup": "Ole Miss @ South Dakota State", "pick": "Over 139.5", "line": 139.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-21T13:15:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-21-136074b6", "matchup": "Morehead State @ Tennessee", "pick": "Morehead State +50.5", "line": 50.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-21T14:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-21-e3eb4ec3", "matchup": "Morehead State @ Tennessee", "pick": "Over 158.5", "line": 158.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2026-12-21T14:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-21-3e842f4b", "matchup": "UL Monroe @ Oklahoma", "pick": "UL Monroe +47.5", "line": 47.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-21T14:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-21-94ee98e4", "matchup": "Utah @ Arizona State", "pick": "Arizona State −6.5", "line": -6.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-21T15:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-21-e07f4604", "matchup": "Norfolk State @ North Carolina", "pick": "North Carolina −39.5", "line": -39.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2026-12-21T16:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-21-80c2f06a", "matchup": "Baylor @ Houston", "pick": "Baylor −16.5", "line": -16.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2026-12-21T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-21-fb784ecc", "matchup": "Baylor @ Houston", "pick": "Over 153.5", "line": 153.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2026-12-21T20:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NHL",
+ "date": "2026-12-21",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nhl-2026-12-21-3a857337", "matchup": "WSH @ TOR", "pick": "Alex Ovechkin (WSH) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": -155, "book": "BetMGM", "start": "2026-12-21T14:00:00-05:00", "locked_at": "2026-12-21T10:50:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nhl-2026-12-21-28cdd0a9", "matchup": "WSH @ TOR", "pick": "John Tavares (TOR) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": -120, "book": "BetMGM", "start": "2026-12-21T14:00:00-05:00", "locked_at": "2026-12-21T10:50:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

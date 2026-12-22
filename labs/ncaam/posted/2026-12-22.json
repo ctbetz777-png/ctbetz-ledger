@@ -4,6 +4,7 @@
  "date": "2026-12-22",
  "status": "SHADOW",
  "plays": [
+ {"id": "ncaam-2026-12-22-74f96f1d", "matchup": "Alabama A&M @ NC State", "pick": "Alabama A&M +29.5", "line": 29.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -116, "book": "DraftKings", "start": "2026-12-22T13:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaam-2026-12-22-6f2d6038", "matchup": "Alabama A&M @ NC State", "pick": "Over 147.5", "line": 147.5, "market": "Total", "event": null, "tier": "LEAN", "price": -107, "book": "DraftKings", "start": "2026-12-22T13:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaam-2026-12-22-6ca45ee6", "matchup": "Fairfield @ New Hampshire", "pick": "New Hampshire +3.5", "line": 3.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-22T13:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaam-2026-12-22-d233fc32", "matchup": "Sacred Heart @ Kentucky", "pick": "Over 155.5", "line": 155.5, "market": "Total", "event": null, "tier": "LEAN", "price": -109, "book": "DraftKings", "start": "2026-12-22T13:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},

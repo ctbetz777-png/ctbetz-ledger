@@ -1,0 +1,20 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NHL",
+ "date": "2026-12-22",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nhl-2026-12-22-4618f4c9", "matchup": "BOS @ NYI", "pick": "Brayden Schenn (NYI) Over 1.5 Shots on goal", "line": 1.5, "market": "SOG", "event": null, "tier": "LEAN", "price": 100, "book": "BetMGM", "start": "2026-12-22T19:00:00-05:00", "locked_at": "2026-12-22T15:45:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-22-c5aadff5", "matchup": "BOS @ NYI", "pick": "David Pastrnak (BOS) Over 1.5 Points", "line": 1.5, "market": "Points", "event": null, "tier": "PLAY", "price": 175, "book": "Bally Bet", "start": "2026-12-22T19:00:00-05:00", "locked_at": "2026-12-22T15:45:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-22-5dd862a1", "matchup": "BUF @ PIT", "pick": "Ben Kindel (PIT) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 105, "book": "BetMGM", "start": "2026-12-22T19:00:00-05:00", "locked_at": "2026-12-22T15:45:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-22-8f352d4d", "matchup": "BUF @ PIT", "pick": "Tage Thompson (BUF) Over 1.5 Points", "line": 1.5, "market": "Points", "event": null, "tier": "PLAY", "price": 185, "book": "ESPN BET", "start": "2026-12-22T19:00:00-05:00", "locked_at": "2026-12-22T15:45:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nhl-2026-12-22-7120ff12", "matchup": "MTL @ CBJ", "pick": "Charlie Coyle (CBJ) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 100, "book": "DraftKings", "start": "2026-12-22T19:00:00-05:00", "locked_at": "2026-12-22T15:45:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-22-ecb83679", "matchup": "NJD @ NYR", "pick": "Anthony Mantha (NJD) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 150, "book": "Bally Bet", "start": "2026-12-22T19:00:00-05:00", "locked_at": "2026-12-22T15:45:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-22-2a844896", "matchup": "NJD @ NYR", "pick": "Pavel Dorofeyev (NYR) Over 2.5 Shots on goal", "line": 2.5, "market": "SOG", "event": null, "tier": "LEAN", "price": 130, "book": "BetMGM", "start": "2026-12-22T19:00:00-05:00", "locked_at": "2026-12-22T15:45:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-22-8f65d44a", "matchup": "STL @ TBL", "pick": "Charle-Edouard D'Astous (TBL) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 150, "book": "BetMGM", "start": "2026-12-22T19:00:00-05:00", "locked_at": "2026-12-22T15:45:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-22-c294bb4f", "matchup": "TOR @ DET", "pick": "Darren Raddysh (TOR) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": -104, "book": "FanDuel", "start": "2026-12-22T19:00:00-05:00", "locked_at": "2026-12-22T15:45:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-22-2a88556b", "matchup": "CGY @ DAL", "pick": "Jason Robertson (DAL) Over 1.5 Points", "line": 1.5, "market": "Points", "event": null, "tier": "PLAY", "price": 165, "book": "BetMGM", "start": "2026-12-22T20:00:00-05:00", "locked_at": "2026-12-22T15:45:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-22-1a070bdd", "matchup": "LAK @ MIN", "pick": "Kirill Kaprizov (MIN) Over 1.5 Points", "line": 1.5, "market": "Points", "event": null, "tier": "PLAY", "price": 155, "book": "BetMGM", "start": "2026-12-22T20:00:00-05:00", "locked_at": "2026-12-22T15:45:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-22-7d560c8a", "matchup": "WPG @ NSH", "pick": "Mavrik Bourque (NSH) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": -125, "book": "DraftKings", "start": "2026-12-22T20:00:00-05:00", "locked_at": "2026-12-22T15:45:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

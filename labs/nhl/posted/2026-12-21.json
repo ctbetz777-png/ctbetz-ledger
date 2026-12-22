@@ -4,9 +4,9 @@
  "date": "2026-12-21",
  "status": "SHADOW",
  "plays": [
- {"id": "nhl-2026-12-21-3a857337", "matchup": "WSH @ TOR", "pick": "Alex Ovechkin (WSH) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": -155, "book": "BetMGM", "start": "2026-12-21T14:00:00-05:00", "locked_at": "2026-12-21T10:50:00-05:00", "in_record": false, "result": null, "units": null},
- {"id": "nhl-2026-12-21-28cdd0a9", "matchup": "WSH @ TOR", "pick": "John Tavares (TOR) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": -120, "book": "BetMGM", "start": "2026-12-21T14:00:00-05:00", "locked_at": "2026-12-21T10:50:00-05:00", "in_record": true, "result": null, "units": null},
- {"id": "nhl-2026-12-21-18a8d398", "matchup": "UTA @ VAN", "pick": "Mikhail Sergachev (UTA) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 143, "book": "Bally Bet", "start": "2026-12-21T21:00:00-05:00", "locked_at": "2026-12-21T19:16:00-05:00", "in_record": true, "result": null, "units": null},
- {"id": "nhl-2026-12-21-3da0a304", "matchup": "CAR @ VGK", "pick": "Jack Eichel (VGK) Over 1.5 Points", "line": 1.5, "market": "Points", "event": null, "tier": "PLAY", "price": 200, "book": "ESPN BET", "start": "2026-12-21T22:00:00-05:00", "locked_at": "2026-12-21T19:16:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "nhl-2026-12-21-3a857337", "matchup": "WSH @ TOR", "pick": "Alex Ovechkin (WSH) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": -155, "book": "BetMGM", "start": "2026-12-21T14:00:00-05:00", "locked_at": "2026-12-21T10:50:00-05:00", "in_record": false, "result": "W", "units": 0.65},
+ {"id": "nhl-2026-12-21-28cdd0a9", "matchup": "WSH @ TOR", "pick": "John Tavares (TOR) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": -120, "book": "BetMGM", "start": "2026-12-21T14:00:00-05:00", "locked_at": "2026-12-21T10:50:00-05:00", "in_record": true, "result": "W", "units": 0.83},
+ {"id": "nhl-2026-12-21-18a8d398", "matchup": "UTA @ VAN", "pick": "Mikhail Sergachev (UTA) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 143, "book": "Bally Bet", "start": "2026-12-21T21:00:00-05:00", "locked_at": "2026-12-21T19:16:00-05:00", "in_record": true, "result": "W", "units": 1.43},
+ {"id": "nhl-2026-12-21-3da0a304", "matchup": "CAR @ VGK", "pick": "Jack Eichel (VGK) Over 1.5 Points", "line": 1.5, "market": "Points", "event": null, "tier": "PLAY", "price": 200, "book": "ESPN BET", "start": "2026-12-21T22:00:00-05:00", "locked_at": "2026-12-21T19:16:00-05:00", "in_record": true, "result": "L", "units": -1.0}
  ]
 }

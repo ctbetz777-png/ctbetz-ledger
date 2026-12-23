@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NBA",
+ "date": "2026-12-23",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nba-2026-12-23-d95cbc71", "matchup": "CLE @ WAS", "pick": "Alex Sarr Over 14.5 points", "line": 14.5, "market": "Points", "event": null, "tier": "TRACKING", "price": 208, "book": "DraftKings", "start": "2026-12-23T19:00:00-05:00", "locked_at": "2026-12-23T15:14:00-05:00", "in_record": false, "result": null, "units": null}
+ ]
+}

@@ -4,6 +4,9 @@
  "date": "2026-12-23",
  "status": "SHADOW",
  "plays": [
- {"id": "nba-2026-12-23-d95cbc71", "matchup": "CLE @ WAS", "pick": "Alex Sarr Over 14.5 points", "line": 14.5, "market": "Points", "event": null, "tier": "TRACKING", "price": 208, "book": "DraftKings", "start": "2026-12-23T19:00:00-05:00", "locked_at": "2026-12-23T15:14:00-05:00", "in_record": false, "result": null, "units": null}
+ {"id": "nba-2026-12-23-d95cbc71", "matchup": "CLE @ WAS", "pick": "Alex Sarr Over 14.5 points", "line": 14.5, "market": "Points", "event": null, "tier": "TRACKING", "price": 208, "book": "DraftKings", "start": "2026-12-23T19:00:00-05:00", "locked_at": "2026-12-23T15:14:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nba-2026-12-23-b38615ca", "matchup": "CHI @ MIA", "pick": "Pelle Larsson Over 3.5 rebounds", "line": 3.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": 116, "book": "DraftKings", "start": "2026-12-23T19:30:00-05:00", "locked_at": "2026-12-23T15:31:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nba-2026-12-23-4f59e78f", "matchup": "POR @ BOS", "pick": "Payton Pritchard Over 14.5 points", "line": 14.5, "market": "Points", "event": null, "tier": "TRACKING", "price": 118, "book": "DraftKings", "start": "2026-12-23T19:30:00-05:00", "locked_at": "2026-12-23T15:31:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nba-2026-12-23-fa47345c", "matchup": "UTA @ NYK", "pick": "Josh Hart Over 9.5 points", "line": 9.5, "market": "Points", "event": null, "tier": "LEAN", "price": -113, "book": "DraftKings", "start": "2026-12-23T19:30:00-05:00", "locked_at": "2026-12-23T15:31:00-05:00", "in_record": true, "result": null, "units": null}
  ]
 }

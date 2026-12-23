@@ -1,0 +1,16 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAW",
+ "date": "2026-12-23",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaaw-2026-12-23-34c391bc", "matchup": "Norfolk State @ High Point", "pick": "High Point −16.5", "line": -16.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2026-12-23T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-23-6b5da839", "matchup": "Norfolk State @ High Point", "pick": "Under 125.5", "line": 125.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-23T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-23-8f0d5e32", "matchup": "Providence @ Georgetown", "pick": "Georgetown −10.5", "line": -10.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-23T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-23-e35f6b37", "matchup": "Providence @ Georgetown", "pick": "Under 123.5", "line": 123.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-23T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-23-fa73e150", "matchup": "Xavier @ Seton Hall", "pick": "Over 126.5", "line": 126.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-23T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-23-3771fefb", "matchup": "Xavier @ Seton Hall", "pick": "Seton Hall −10.5", "line": -10.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2026-12-23T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-23-13de39f2", "matchup": "Incarnate Word @ SMU", "pick": "Incarnate Word +17.5", "line": 17.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-23T13:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-23-b66cd6ed", "matchup": "Incarnate Word @ SMU", "pick": "Under 127.5", "line": 127.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2026-12-23T13:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

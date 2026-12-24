@@ -1,0 +1,18 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NFL",
+ "date": "2026-12-24",
+ "status": "LIVE TEST",
+ "plays": [
+ {"id": "nfl-2026-12-24-77bbf10c", "matchup": "HOU @ PHI", "pick": "AJ Dillon Under 16.5 Rush Yds", "line": 16.5, "market": "Rush Yds", "event": null, "tier": "LEAN", "price": -125, "book": "BetMGM", "start": "2026-12-24T20:15:00-05:00", "locked_at": "2026-12-24T17:20:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-24-1ac88abe", "matchup": "HOU @ PHI", "pick": "C.J. Stroud Over 19.5 Completions", "line": 19.5, "market": "Completions", "event": null, "tier": "LEAN", "price": -165, "book": "BetMGM", "start": "2026-12-24T20:15:00-05:00", "locked_at": "2026-12-24T17:20:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-24-aa7e7289", "matchup": "HOU @ PHI", "pick": "C.J. Stroud Over 207.5 Pass Yds", "line": 207.5, "market": "Pass Yds", "event": null, "tier": "LEAN", "price": -115, "book": "BetRivers", "start": "2026-12-24T20:15:00-05:00", "locked_at": "2026-12-24T17:20:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-24-2af2fa90", "matchup": "HOU @ PHI", "pick": "Dallas Goedert Under 3.5 Receptions", "line": 3.5, "market": "Receptions", "event": null, "tier": "LEAN", "price": -162, "book": "DraftKings", "start": "2026-12-24T20:15:00-05:00", "locked_at": "2026-12-24T17:20:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-24-000c6369", "matchup": "HOU @ PHI", "pick": "Dalton Schultz Over 2.5 Receptions", "line": 2.5, "market": "Receptions", "event": null, "tier": "LEAN", "price": -118, "book": "BetMGM", "start": "2026-12-24T20:15:00-05:00", "locked_at": "2026-12-24T17:20:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-24-943dc7ac", "matchup": "HOU @ PHI", "pick": "Marvin Harrison Jr. Over 2.5 Receptions", "line": 2.5, "market": "Receptions", "event": null, "tier": "LEAN", "price": -111, "book": "BetMGM", "start": "2026-12-24T20:15:00-05:00", "locked_at": "2026-12-24T17:20:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-24-b7cadbfd", "matchup": "HOU @ PHI", "pick": "Tank Dell Over 2.5 Receptions", "line": 2.5, "market": "Receptions", "event": null, "tier": "LEAN", "price": -114, "book": "FanDuel", "start": "2026-12-24T20:15:00-05:00", "locked_at": "2026-12-24T17:20:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-24-118c8d0c", "matchup": "HOU @ PHI", "pick": "Tanner McKee Under 0.5 Pass TDs", "line": 0.5, "market": "Pass TDs", "event": null, "tier": "LEAN", "price": 121, "book": "DraftKings", "start": "2026-12-24T20:15:00-05:00", "locked_at": "2026-12-24T17:20:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-24-462e505a", "matchup": "HOU @ PHI", "pick": "Woody Marks Under 2.5 Receptions", "line": 2.5, "market": "Receptions", "event": null, "tier": "LEAN", "price": -144, "book": "DraftKings", "start": "2026-12-24T20:15:00-05:00", "locked_at": "2026-12-24T17:20:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-24-e86c6c6c", "matchup": "HOU @ PHI", "pick": "Woody Marks Under 52.5 Rush Yds", "line": 52.5, "market": "Rush Yds", "event": null, "tier": "LEAN", "price": -113, "book": "FanDuel", "start": "2026-12-24T20:15:00-05:00", "locked_at": "2026-12-24T17:20:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

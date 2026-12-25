@@ -1,0 +1,12 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NFL",
+ "date": "2026-12-25",
+ "status": "LIVE TEST",
+ "plays": [
+ {"id": "nfl-2026-12-25-aa72c8a3", "matchup": "GB @ CHI", "pick": "Colston Loveland Under 3.5 Receptions", "line": 3.5, "market": "Receptions", "event": null, "tier": "LEAN", "price": -150, "book": "BetMGM", "start": "2026-12-25T13:00:00-05:00", "locked_at": "2026-12-25T10:01:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-25-922a9e86", "matchup": "GB @ CHI", "pick": "Jonnu Smith Under 1.5 Receptions", "line": 1.5, "market": "Receptions", "event": null, "tier": "LEAN", "price": 112, "book": "DraftKings", "start": "2026-12-25T13:00:00-05:00", "locked_at": "2026-12-25T10:01:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-25-06413f46", "matchup": "GB @ CHI", "pick": "Kalif Raymond Over 2.5 Receptions", "line": 2.5, "market": "Receptions", "event": null, "tier": "LEAN", "price": -125, "book": "BetMGM", "start": "2026-12-25T13:00:00-05:00", "locked_at": "2026-12-25T10:01:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nfl-2026-12-25-64d6461e", "matchup": "GB @ CHI", "pick": "Rome Odunze Over 3.5 Receptions", "line": 3.5, "market": "Receptions", "event": null, "tier": "LEAN", "price": -148, "book": "DraftKings", "start": "2026-12-25T13:00:00-05:00", "locked_at": "2026-12-25T10:01:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

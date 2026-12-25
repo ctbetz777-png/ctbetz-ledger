@@ -5,6 +5,7 @@
  "status": "SHADOW",
  "plays": [
  {"id": "nba-2026-12-25-747964d8", "matchup": "SAS @ NYK", "pick": "Stephon Castle Over 14.5 points", "line": 14.5, "market": "Points", "event": null, "tier": "TRACKING", "price": -151, "book": "DraftKings", "start": "2026-12-25T12:00:00-05:00", "locked_at": "2026-12-25T08:03:00-05:00", "in_record": false, "result": null, "units": null},
- {"id": "nba-2026-12-25-3b934bc1", "matchup": "MIA @ BOS", "pick": "Derrick White Over 14.5 points", "line": 14.5, "market": "Points", "event": null, "tier": "LEAN", "price": 103, "book": "DraftKings", "start": "2026-12-25T14:30:00-05:00", "locked_at": "2026-12-25T12:21:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "nba-2026-12-25-3b934bc1", "matchup": "MIA @ BOS", "pick": "Derrick White Over 14.5 points", "line": 14.5, "market": "Points", "event": null, "tier": "LEAN", "price": 103, "book": "DraftKings", "start": "2026-12-25T14:30:00-05:00", "locked_at": "2026-12-25T12:21:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nba-2026-12-25-21710d4c", "matchup": "PHI @ LAL", "pick": "VJ Edgecombe Over 14.5 points", "line": 14.5, "market": "Points", "event": null, "tier": "LEAN", "price": 149, "book": "DraftKings", "start": "2026-12-25T17:00:00-05:00", "locked_at": "2026-12-25T13:08:00-05:00", "in_record": true, "result": null, "units": null}
  ]
 }

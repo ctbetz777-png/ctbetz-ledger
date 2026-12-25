@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NBA",
+ "date": "2026-12-25",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nba-2026-12-25-747964d8", "matchup": "SAS @ NYK", "pick": "Stephon Castle Over 14.5 points", "line": 14.5, "market": "Points", "event": null, "tier": "TRACKING", "price": -151, "book": "DraftKings", "start": "2026-12-25T12:00:00-05:00", "locked_at": "2026-12-25T08:03:00-05:00", "in_record": false, "result": null, "units": null}
+ ]
+}

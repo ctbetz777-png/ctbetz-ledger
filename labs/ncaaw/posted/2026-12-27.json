@@ -1,0 +1,11 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAW",
+ "date": "2026-12-27",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaaw-2026-12-27-bf8e04a4", "matchup": "Alcorn State @ LSU", "pick": "Over 145.5", "line": 145.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -112, "book": "BetRivers", "start": "2026-12-27T15:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-27-8d86a7bf", "matchup": "Mississippi Valley State @ Ole Miss", "pick": "Mississippi Valley State +60.5", "line": 60.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -121, "book": "BetRivers", "start": "2026-12-27T15:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2026-12-27-79e045ec", "matchup": "Mississippi Valley State @ Ole Miss", "pick": "Over 147.5", "line": 147.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -112, "book": "BetRivers", "start": "2026-12-27T15:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

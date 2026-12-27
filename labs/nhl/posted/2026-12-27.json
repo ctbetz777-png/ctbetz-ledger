@@ -4,6 +4,9 @@
  "date": "2026-12-27",
  "status": "SHADOW",
  "plays": [
- {"id": "nhl-2026-12-27-5434ca34", "matchup": "PHI @ CHI", "pick": "Tyler Bertuzzi (CHI) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": -105, "book": "BetMGM", "start": "2026-12-27T15:00:00-05:00", "locked_at": "2026-12-27T11:47:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "nhl-2026-12-27-5434ca34", "matchup": "PHI @ CHI", "pick": "Tyler Bertuzzi (CHI) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": -105, "book": "BetMGM", "start": "2026-12-27T15:00:00-05:00", "locked_at": "2026-12-27T11:47:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-27-f0df2b70", "matchup": "NYR @ STL", "pick": "Alexis Lafrenière (NYR) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": -130, "book": "Bally Bet", "start": "2026-12-27T17:00:00-05:00", "locked_at": "2026-12-27T13:48:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-27-55defc55", "matchup": "NYR @ STL", "pick": "Dylan Holloway (STL) Over 2.5 Shots on goal", "line": 2.5, "market": "SOG", "event": null, "tier": "LEAN", "price": 140, "book": "BetMGM", "start": "2026-12-27T17:00:00-05:00", "locked_at": "2026-12-27T13:48:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-27-92c33564", "matchup": "EDM @ CBJ", "pick": "Valeri Nichushkin (CBJ) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 114, "book": "Bally Bet", "start": "2026-12-27T18:00:00-05:00", "locked_at": "2026-12-27T13:48:00-05:00", "in_record": true, "result": null, "units": null}
  ]
 }

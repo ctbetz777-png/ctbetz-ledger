@@ -4,6 +4,7 @@
  "date": "2026-12-27",
  "status": "SHADOW",
  "plays": [
- {"id": "nba-2026-12-27-502c21b9", "matchup": "OKC @ HOU", "pick": "Marcus Smart Over 9.5 points", "line": 9.5, "market": "Points", "event": null, "tier": "TRACKING", "price": 194, "book": "DraftKings", "start": "2026-12-27T15:30:00-05:00", "locked_at": "2026-12-27T11:57:00-05:00", "in_record": false, "result": null, "units": null}
+ {"id": "nba-2026-12-27-502c21b9", "matchup": "OKC @ HOU", "pick": "Marcus Smart Over 9.5 points", "line": 9.5, "market": "Points", "event": null, "tier": "TRACKING", "price": 194, "book": "DraftKings", "start": "2026-12-27T15:30:00-05:00", "locked_at": "2026-12-27T11:57:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nba-2026-12-27-75c6600d", "matchup": "OKC @ HOU", "pick": "Tari Eason Over 5.5 rebounds", "line": 5.5, "market": "Rebounds", "event": null, "tier": "LEAN", "price": 102, "book": "DraftKings", "start": "2026-12-27T15:30:00-05:00", "locked_at": "2026-12-27T12:13:00-05:00", "in_record": true, "result": null, "units": null}
  ]
 }

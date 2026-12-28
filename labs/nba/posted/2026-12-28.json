@@ -5,6 +5,7 @@
  "status": "SHADOW",
  "plays": [
  {"id": "nba-2026-12-28-1e5697b0", "matchup": "NOP @ TOR", "pick": "Ja'Kobe Walter Over 3.5 rebounds", "line": 3.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": -102, "book": "DraftKings", "start": "2026-12-28T19:30:00-05:00", "locked_at": "2026-12-28T16:15:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nba-2026-12-28-b9a45706", "matchup": "CLE @ BOS", "pick": "Derrick White Under 3.5 rebounds", "line": 3.5, "market": "Rebounds", "event": null, "tier": "LEAN", "price": 108, "book": "DraftKings", "start": "2026-12-28T20:00:00-05:00", "locked_at": "2026-12-28T17:03:00-05:00", "in_record": true, "result": null, "units": null},
  {"id": "nba-2026-12-28-1dc06fc5", "matchup": "CLE @ BOS", "pick": "Jayson Tatum Under 7.5 rebounds", "line": 7.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": -104, "book": "DraftKings", "start": "2026-12-28T20:00:00-05:00", "locked_at": "2026-12-28T16:00:00-05:00", "in_record": false, "result": null, "units": null}
  ]
 }

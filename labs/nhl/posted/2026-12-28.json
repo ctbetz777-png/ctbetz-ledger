@@ -1,0 +1,10 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NHL",
+ "date": "2026-12-28",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nhl-2026-12-28-75f68000", "matchup": "VGK @ MIN", "pick": "Brock Faber (MIN) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 150, "book": "BetMGM", "start": "2026-12-28T14:00:00-05:00", "locked_at": "2026-12-28T10:47:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nhl-2026-12-28-4f28a9d4", "matchup": "VGK @ MIN", "pick": "Matt Boldy (MIN) Over 1.5 Points", "line": 1.5, "market": "Points", "event": null, "tier": "PLAY", "price": 215, "book": "FanDuel", "start": "2026-12-28T14:00:00-05:00", "locked_at": "2026-12-28T10:47:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

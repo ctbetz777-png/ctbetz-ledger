@@ -4,6 +4,6 @@
  "date": "2026-12-29",
  "status": "SHADOW",
  "plays": [
- {"id": "ncaaw-2026-12-29-38c909c7", "matchup": "Iowa @ Illinois", "pick": "Illinois +4.5", "line": 4.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -115, "book": "BetRivers", "start": "2026-12-29T13:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ {"id": "ncaaw-2026-12-29-38c909c7", "matchup": "Iowa @ Illinois", "pick": "Illinois +4.5", "line": 4.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -115, "book": "BetRivers", "start": "2026-12-29T13:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0}
  ]
 }

@@ -4,9 +4,9 @@
  "date": "2026-12-28",
  "status": "SHADOW",
  "plays": [
- {"id": "nba-2026-12-28-1e5697b0", "matchup": "NOP @ TOR", "pick": "Ja'Kobe Walter Over 3.5 rebounds", "line": 3.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": -102, "book": "DraftKings", "start": "2026-12-28T19:30:00-05:00", "locked_at": "2026-12-28T16:15:00-05:00", "in_record": false, "result": null, "units": null},
- {"id": "nba-2026-12-28-b9a45706", "matchup": "CLE @ BOS", "pick": "Derrick White Under 3.5 rebounds", "line": 3.5, "market": "Rebounds", "event": null, "tier": "LEAN", "price": 108, "book": "DraftKings", "start": "2026-12-28T20:00:00-05:00", "locked_at": "2026-12-28T17:03:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nba-2026-12-28-1e5697b0", "matchup": "NOP @ TOR", "pick": "Ja'Kobe Walter Over 3.5 rebounds", "line": 3.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": -102, "book": "DraftKings", "start": "2026-12-28T19:30:00-05:00", "locked_at": "2026-12-28T16:15:00-05:00", "in_record": false, "result": "L", "units": -1.0},
+ {"id": "nba-2026-12-28-b9a45706", "matchup": "CLE @ BOS", "pick": "Derrick White Under 3.5 rebounds", "line": 3.5, "market": "Rebounds", "event": null, "tier": "LEAN", "price": 108, "book": "DraftKings", "start": "2026-12-28T20:00:00-05:00", "locked_at": "2026-12-28T17:03:00-05:00", "in_record": true, "result": "W", "units": 1.08},
  {"id": "nba-2026-12-28-1dc06fc5", "matchup": "CLE @ BOS", "pick": "Jayson Tatum Under 7.5 rebounds", "line": 7.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": -104, "book": "DraftKings", "start": "2026-12-28T20:00:00-05:00", "locked_at": "2026-12-28T16:00:00-05:00", "in_record": false, "result": null, "units": null},
- {"id": "nba-2026-12-28-f13a0d84", "matchup": "MIN @ DEN", "pick": "Derrick Jones Jr. Over 5.5 rebounds", "line": 5.5, "market": "Rebounds", "event": null, "tier": "LEAN", "price": 214, "book": "DraftKings", "start": "2026-12-28T22:30:00-05:00", "locked_at": "2026-12-28T19:55:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "nba-2026-12-28-f13a0d84", "matchup": "MIN @ DEN", "pick": "Derrick Jones Jr. Over 5.5 rebounds", "line": 5.5, "market": "Rebounds", "event": null, "tier": "LEAN", "price": 214, "book": "DraftKings", "start": "2026-12-28T22:30:00-05:00", "locked_at": "2026-12-28T19:55:00-05:00", "in_record": true, "result": "L", "units": -1.0}
  ]
 }

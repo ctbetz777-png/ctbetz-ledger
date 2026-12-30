@@ -6,7 +6,7 @@
  "plays": [
  {"id": "ncaaw-2026-12-30-9ce2aa97", "matchup": "Creighton @ Seton Hall", "pick": "Seton Hall −1.5", "line": -1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -129, "book": "BetRivers", "start": "2026-12-30T13:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0},
  {"id": "ncaaw-2026-12-30-1cd24716", "matchup": "Creighton @ Seton Hall", "pick": "Under 127.5", "line": 127.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -122, "book": "BetRivers", "start": "2026-12-30T13:00:00-05:00", "locked_at": null, "in_record": true, "result": "W", "units": 0.82},
- {"id": "ncaaw-2026-12-30-92d4f16b", "matchup": "Bucknell @ Colgate", "pick": "Colgate +10.5", "line": 10.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -120, "book": "BetRivers", "start": "2026-12-30T14:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
- {"id": "ncaaw-2026-12-30-7fba886d", "matchup": "Bucknell @ Colgate", "pick": "Under 113.5", "line": 113.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -114, "book": "BetRivers", "start": "2026-12-30T14:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ {"id": "ncaaw-2026-12-30-92d4f16b", "matchup": "Bucknell @ Colgate", "pick": "Colgate +10.5", "line": 10.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -120, "book": "BetRivers", "start": "2026-12-30T14:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0},
+ {"id": "ncaaw-2026-12-30-7fba886d", "matchup": "Bucknell @ Colgate", "pick": "Under 113.5", "line": 113.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -114, "book": "BetRivers", "start": "2026-12-30T14:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0}
  ]
 }

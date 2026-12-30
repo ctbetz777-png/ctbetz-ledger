@@ -4,7 +4,7 @@
  "date": "2026-12-30",
  "status": "SHADOW",
  "plays": [
- {"id": "ncaam-2026-12-30-a2e6d953", "matchup": "Chattanooga @ Western Carolina", "pick": "Over 147.5", "line": 147.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-30T13:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2026-12-30-a2e6d953", "matchup": "Chattanooga @ Western Carolina", "pick": "Over 147.5", "line": 147.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2026-12-30T13:00:00-05:00", "locked_at": null, "in_record": true, "result": "L", "units": -1.0},
  {"id": "ncaam-2026-12-30-4a96deaf", "matchup": "Army @ Holy Cross", "pick": "Holy Cross +3.5", "line": 3.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -111, "book": "DraftKings", "start": "2026-12-30T14:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaam-2026-12-30-c02e0a0d", "matchup": "Army @ Holy Cross", "pick": "Over 140.5", "line": 140.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2026-12-30T14:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaam-2026-12-30-2a3a2e09", "matchup": "New Haven @ Nebraska", "pick": "Under 140.5", "line": 140.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -105, "book": "DraftKings", "start": "2026-12-30T14:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},

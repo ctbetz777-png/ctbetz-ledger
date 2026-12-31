@@ -5,7 +5,9 @@
  "status": "SHADOW",
  "plays": [
  {"id": "nba-2026-12-31-228de0dd", "matchup": "SAS @ CHA", "pick": "Moussa Diabate Under 9.5 points", "line": 9.5, "market": "Points", "event": null, "tier": "LEAN", "price": -119, "book": "DraftKings", "start": "2026-12-31T13:00:00-05:00", "locked_at": "2026-12-31T09:09:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nba-2026-12-31-91ee8397", "matchup": "LAC @ CLE", "pick": "Aaron Gordon Under 5.5 rebounds", "line": 5.5, "market": "Rebounds", "event": null, "tier": "LEAN", "price": 100, "book": "DraftKings", "start": "2026-12-31T15:00:00-05:00", "locked_at": "2026-12-31T13:40:00-05:00", "in_record": true, "result": null, "units": null},
  {"id": "nba-2026-12-31-496bfb10", "matchup": "MIL @ ATL", "pick": "Dyson Daniels Over 14.5 points", "line": 14.5, "market": "Points", "event": null, "tier": "TRACKING", "price": 241, "book": "DraftKings", "start": "2026-12-31T15:00:00-05:00", "locked_at": "2026-12-31T12:52:00-05:00", "in_record": false, "result": null, "units": null},
- {"id": "nba-2026-12-31-4fe321be", "matchup": "ORL @ IND", "pick": "Obi Toppin Under 3.5 rebounds", "line": 3.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": 106, "book": "DraftKings", "start": "2026-12-31T15:00:00-05:00", "locked_at": "2026-12-31T13:08:00-05:00", "in_record": false, "result": null, "units": null}
+ {"id": "nba-2026-12-31-4fe321be", "matchup": "ORL @ IND", "pick": "Obi Toppin Under 3.5 rebounds", "line": 3.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": 106, "book": "DraftKings", "start": "2026-12-31T15:00:00-05:00", "locked_at": "2026-12-31T13:08:00-05:00", "in_record": false, "result": null, "units": null},
+ {"id": "nba-2026-12-31-9813e256", "matchup": "ORL @ IND", "pick": "Pascal Siakam Over 19.5 points", "line": 19.5, "market": "Points", "event": null, "tier": "LEAN", "price": -130, "book": "DraftKings", "start": "2026-12-31T15:00:00-05:00", "locked_at": "2026-12-31T13:40:00-05:00", "in_record": true, "result": null, "units": null}
  ]
 }

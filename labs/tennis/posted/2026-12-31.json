@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "Tennis",
+ "date": "2026-12-31",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "tennis-2026-12-31-b9862c5e", "matchup": "Jodie Burrage v Kayla Day", "pick": "Kayla Day to win", "line": null, "market": "Moneyline", "event": "Brisbane Internat · Qualifying 1st Round", "tier": "TRACKING", "price": -186, "book": "BetRivers", "start": "2026-12-31T19:00:00-05:00", "locked_at": "2026-12-31T14:49:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

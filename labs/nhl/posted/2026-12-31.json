@@ -1,0 +1,13 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NHL",
+ "date": "2026-12-31",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "nhl-2026-12-31-63f78277", "matchup": "CAR @ DET", "pick": "Jaccob Slavin (CAR) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 255, "book": "Bally Bet", "start": "2026-12-31T14:00:00-05:00", "locked_at": "2026-12-31T10:45:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-31-d08dae16", "matchup": "MTL @ TBL", "pick": "Gage Goncalves (TBL) Over 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 125, "book": "BetMGM", "start": "2026-12-31T14:00:00-05:00", "locked_at": "2026-12-31T10:45:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-31-7de431a5", "matchup": "PIT @ OTT", "pick": "Evgeni Malkin (PIT) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "PLAY", "price": 112, "book": "Bally Bet", "start": "2026-12-31T14:00:00-05:00", "locked_at": "2026-12-31T10:45:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-31-e678d025", "matchup": "WSH @ CBJ", "pick": "Alex Tuch (WSH) Under 0.5 Points", "line": 0.5, "market": "Points", "event": null, "tier": "LEAN", "price": 120, "book": "Bally Bet", "start": "2026-12-31T14:00:00-05:00", "locked_at": "2026-12-31T10:45:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nhl-2026-12-31-fa7de200", "matchup": "STL @ VGK", "pick": "Jack Eichel (VGK) Over 1.5 Points", "line": 1.5, "market": "Points", "event": null, "tier": "LEAN", "price": 175, "book": "BetMGM", "start": "2026-12-31T15:00:00-05:00", "locked_at": "2026-12-31T10:45:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

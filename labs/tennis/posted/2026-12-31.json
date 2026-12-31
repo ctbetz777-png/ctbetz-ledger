@@ -4,6 +4,8 @@
  "date": "2026-12-31",
  "status": "SHADOW",
  "plays": [
- {"id": "tennis-2026-12-31-b9862c5e", "matchup": "Jodie Burrage v Kayla Day", "pick": "Kayla Day to win", "line": null, "market": "Moneyline", "event": "Brisbane Internat · Qualifying 1st Round", "tier": "TRACKING", "price": -186, "book": "BetRivers", "start": "2026-12-31T19:00:00-05:00", "locked_at": "2026-12-31T14:49:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "tennis-2026-12-31-b9862c5e", "matchup": "Jodie Burrage v Kayla Day", "pick": "Kayla Day to win", "line": null, "market": "Moneyline", "event": "Brisbane Internat · Qualifying 1st Round", "tier": "TRACKING", "price": -186, "book": "BetRivers", "start": "2026-12-31T19:00:00-05:00", "locked_at": "2026-12-31T14:49:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "tennis-2026-12-31-b2993de0", "matchup": "Oleksandra Oliynykova v Olivia Gadecki", "pick": "Oleksandra Oliynykova to win", "line": null, "market": "Moneyline", "event": "Brisbane Internat · Qualifying 1st Round", "tier": "TRACKING", "price": 190, "book": "BetRivers", "start": "2026-12-31T20:30:00-05:00", "locked_at": "2026-12-31T16:16:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "tennis-2026-12-31-719b71a2", "matchup": "Polina Kudermetova v Rebecca Sramkova", "pick": "Polina Kudermetova to win", "line": null, "market": "Moneyline", "event": "Brisbane Internat · Qualifying 1st Round", "tier": "TRACKING", "price": -125, "book": "BetRivers", "start": "2026-12-31T20:30:00-05:00", "locked_at": "2026-12-31T16:16:00-05:00", "in_record": true, "result": null, "units": null}
  ]
 }

@@ -5,7 +5,12 @@
  "status": "SHADOW",
  "plays": [
  {"id": "ncaam-2027-01-02-ae1d3df9", "matchup": "Texas Tech @ Cincinnati", "pick": "Texas Tech +1.5", "line": 1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -111, "book": "DraftKings", "start": "2027-01-02T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2027-01-02-4a884689", "matchup": "California @ Duke", "pick": "Duke −16.5", "line": -16.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -107, "book": "DraftKings", "start": "2027-01-02T14:15:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
  {"id": "ncaam-2027-01-02-46ac0d75", "matchup": "Kentucky @ Oklahoma", "pick": "Over 141.5", "line": 141.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -115, "book": "DraftKings", "start": "2027-01-02T16:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
- {"id": "ncaam-2027-01-02-90fdcbfd", "matchup": "Florida @ Texas", "pick": "Over 153.5", "line": 153.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -111, "book": "DraftKings", "start": "2027-01-02T18:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ {"id": "ncaam-2027-01-02-9406e307", "matchup": "Utah @ UCF", "pick": "Over 148.5", "line": 148.5, "market": "Total", "event": null, "tier": "LEAN", "price": -107, "book": "DraftKings", "start": "2027-01-02T16:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2027-01-02-e21db5a9", "matchup": "Utah @ UCF", "pick": "UCF −11.5", "line": -11.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -111, "book": "DraftKings", "start": "2027-01-02T16:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2027-01-02-90fdcbfd", "matchup": "Florida @ Texas", "pick": "Over 153.5", "line": 153.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -111, "book": "DraftKings", "start": "2027-01-02T18:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2027-01-02-a6152c62", "matchup": "BYU @ Arizona State", "pick": "BYU −1.5", "line": -1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -111, "book": "DraftKings", "start": "2027-01-02T22:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2027-01-02-8d625167", "matchup": "BYU @ Arizona State", "pick": "Over 151.5", "line": 151.5, "market": "Total", "event": null, "tier": "LEAN", "price": -105, "book": "DraftKings", "start": "2027-01-02T22:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
  ]
 }

@@ -1,0 +1,12 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAW",
+ "date": "2027-01-01",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaaw-2027-01-01-41184847", "matchup": "Michigan @ Purdue", "pick": "Michigan −21.5", "line": -21.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -105, "book": "FanDuel", "start": "2027-01-01T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2027-01-01-d0e8abe7", "matchup": "Michigan @ Purdue", "pick": "Over 142.5", "line": 142.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2027-01-01T12:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2027-01-01-ed549319", "matchup": "Oregon @ Penn State", "pick": "Oregon −14.5", "line": -14.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -108, "book": "DraftKings", "start": "2027-01-01T16:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaaw-2027-01-01-15652c3c", "matchup": "Oregon @ Penn State", "pick": "Under 147.5", "line": 147.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2027-01-01T16:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "NCAAM",
+ "date": "2027-01-01",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "ncaam-2027-01-01-393a0080", "matchup": "Canisius @ Marist", "pick": "Marist −12.5", "line": -12.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -114, "book": "DraftKings", "start": "2027-01-01T14:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2027-01-01-2e7ba540", "matchup": "Gardner-Webb @ Winthrop", "pick": "Over 156.5", "line": 156.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -113, "book": "DraftKings", "start": "2027-01-01T14:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2027-01-01-e15ffb35", "matchup": "Gardner-Webb @ Winthrop", "pick": "Winthrop −5.5", "line": -5.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -112, "book": "DraftKings", "start": "2027-01-01T14:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2027-01-01-10a85b85", "matchup": "Niagara @ Sacred Heart", "pick": "Over 153.5", "line": 153.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -113, "book": "DraftKings", "start": "2027-01-01T14:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2027-01-01-c040166b", "matchup": "Iona @ Siena", "pick": "Under 163.5", "line": 163.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2027-01-01T15:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2027-01-01-90ac8693", "matchup": "Drake @ Murray State", "pick": "Murray State −15.5", "line": -15.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -116, "book": "DraftKings", "start": "2027-01-01T16:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2027-01-01-62b2d27d", "matchup": "Presbyterian @ Radford", "pick": "Over 139.5", "line": 139.5, "market": "Total", "event": null, "tier": "LEAN", "price": -107, "book": "DraftKings", "start": "2027-01-01T16:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2027-01-01-93c9cf9a", "matchup": "UIC @ Belmont", "pick": "Belmont +1.5", "line": 1.5, "market": "Spread", "event": null, "tier": "TRACKING", "price": -114, "book": "DraftKings", "start": "2027-01-01T17:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null},
+ {"id": "ncaam-2027-01-01-968aa4b1", "matchup": "UIC @ Belmont", "pick": "Over 136.5", "line": 136.5, "market": "Total", "event": null, "tier": "TRACKING", "price": -110, "book": "DraftKings", "start": "2027-01-01T17:00:00-05:00", "locked_at": null, "in_record": true, "result": null, "units": null}
+ ]
+}

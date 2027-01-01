@@ -1,0 +1,9 @@
+{
+ "schema": "ctbetz.posted/1",
+ "lab": "Tennis",
+ "date": "2027-01-01",
+ "status": "SHADOW",
+ "plays": [
+ {"id": "tennis-2027-01-01-e2a241ed", "matchup": "Anna-Lena Friedsam v Anna Siskova", "pick": "Anna-Lena Friedsam to win", "line": null, "market": "Moneyline", "event": "ASB Classic · Qualifying 1st Round", "tier": "TRACKING", "price": 128, "book": "BetRivers", "start": "2027-01-01T17:00:00-05:00", "locked_at": "2027-01-01T12:48:00-05:00", "in_record": true, "result": null, "units": null}
+ ]
+}

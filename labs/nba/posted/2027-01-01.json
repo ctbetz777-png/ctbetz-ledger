@@ -4,6 +4,7 @@
  "date": "2027-01-01",
  "status": "SHADOW",
  "plays": [
- {"id": "nba-2027-01-01-fe9b0c08", "matchup": "SAS @ WAS", "pick": "Victor Wembanyama Over 11.5 rebounds", "line": 11.5, "market": "Rebounds", "event": null, "tier": "LEAN", "price": -116, "book": "DraftKings", "start": "2027-01-01T17:00:00-05:00", "locked_at": "2027-01-01T13:05:00-05:00", "in_record": true, "result": null, "units": null}
+ {"id": "nba-2027-01-01-fe9b0c08", "matchup": "SAS @ WAS", "pick": "Victor Wembanyama Over 11.5 rebounds", "line": 11.5, "market": "Rebounds", "event": null, "tier": "LEAN", "price": -116, "book": "DraftKings", "start": "2027-01-01T17:00:00-05:00", "locked_at": "2027-01-01T13:05:00-05:00", "in_record": true, "result": null, "units": null},
+ {"id": "nba-2027-01-01-e09012e4", "matchup": "ORL @ DET", "pick": "Paul Reed Over 7.5 rebounds", "line": 7.5, "market": "Rebounds", "event": null, "tier": "TRACKING", "price": 268, "book": "DraftKings", "start": "2027-01-01T19:30:00-05:00", "locked_at": "2027-01-01T15:43:00-05:00", "in_record": false, "result": null, "units": null}
  ]
 }
